@@ -4,148 +4,149 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Nikhila ❤️</title>
+<meta name="theme-color" content="#35152e">
+<title>For Nikhila ❤️ | Happy Birthday</title>
 
-</style>
-  </style>:.gallery {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-  margin: 20px auto;
-  max-width: 430px;
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.gallery .photo {
-  width: 100%;
-  height: 190px;
-  object-fit: cover;
-  margin: 0;
-  border-radius: 16px;
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  min-height: 100vh;
-  font-family: Georgia, serif;
-  color: #fff;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: linear-gradient(145deg,#200d25,#54243f,#9c4569);
+  color: #fff4f8;
   text-align: center;
-  background: linear-gradient(145deg, #210b24, #682c50, #a34e72);
   overflow-x: hidden;
-}
-
-.page {
-  min-height: 100vh;
-  padding: 35px 18px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-h1 {
-  font-size: clamp(2.2rem, 9vw, 3.7rem);
-  color: #ffd8e7;
-  text-shadow: 0 0 20px #ff8ab9;
-  margin: 15px 0;
-}
-
-h2 {
-  color: #ffe0eb;
-  margin: 18px 0;
-}
-
-p {
-  line-height: 1.8;
-  font-size: 17px;
 }
 
 button {
   border: none;
-  border-radius: 30px;
-  padding: 14px 25px;
+  padding: 15px 27px;
   margin: 12px 5px;
+  border-radius: 35px;
+  background: linear-gradient(135deg,#ffe0eb,#f5a8c6);
+  color: #54213b;
   font-size: 16px;
-  background: #ffb6d0;
-  color: #4b1734;
   font-weight: bold;
   cursor: pointer;
-  box-shadow: 0 5px 20px #17081766;
+  box-shadow: 0 5px 22px #ff9fc455;
+  transition: .3s;
 }
 
 button:active {
-  transform: scale(.96);
+  transform: scale(.94);
+}
+
+.page {
+  min-height: 100vh;
+  padding: 45px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
 }
 
 .hidden {
   display: none !important;
 }
 
-.card {
-  width: 100%;
-  max-width: 430px;
-  padding: 24px;
-  margin: 18px auto;
-  border: 1px solid #ffffff55;
-  border-radius: 24px;
-  background: #ffffff16;
-  backdrop-filter: blur(10px);
-  box-shadow: 0 10px 35px #16081766;
+h1 {
+  color: #ffe0ec;
+  font-size: clamp(35px,9vw,58px);
+  text-shadow: 0 0 25px #ff9ec5;
+  line-height: 1.2;
+  margin: 18px 0;
 }
 
-.photo {
-  width: min(270px, 85%);
-  height: 320px;
-  object-fit: cover;
-  border-radius: 22px;
-  border: 4px solid #ffd5e5;
-  box-shadow: 0 0 25px #ff9cbd88;
-  margin: 18px auto;
+h2 {
+  color: #ffd5e5;
+  margin: 18px 0;
+  font-size: 25px;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.9;
 }
 
 .small {
-  font-size: 14px;
-  color: #ffe1eb;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #ffd1e1;
 }
 
-.heart {
-  position: fixed;
-  bottom: -30px;
-  animation: floatUp 8s linear infinite;
-  pointer-events: none;
-  z-index: 0;
+.card {
+  width: 100%;
+  max-width: 480px;
+  padding: 27px 21px;
+  margin: 20px auto;
+  border: 1px solid #ffffff40;
+  border-radius: 25px;
+  background: #ffffff12;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 40px #160b1c55;
 }
 
-@keyframes floatUp {
-  to {
-    transform: translateY(-110vh) rotate(360deg);
-    opacity: 0;
-  }
+.photo-main {
+  width: min(270px,85%);
+  height: 300px;
+  object-fit: cover;
+  border: 4px solid #ffdfeb;
+  border-radius: 25px;
+  margin: 20px auto;
+  box-shadow: 0 0 30px #ff9fc577;
 }
 
-.cake {
-  font-size: 110px;
-  margin: 15px;
-  filter: drop-shadow(0 0 20px #ffb2cf);
+.gallery {
+  width: 100%;
+  max-width: 480px;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 13px;
+  margin: 25px auto;
 }
 
-.candle {
-  font-size: 30px;
-  display: inline-block;
-  animation: flicker .7s infinite alternate;
+.memory {
+  background: #ffffff17;
+  padding: 8px;
+  border: 1px solid #ffffff35;
+  border-radius: 18px;
+  box-shadow: 0 7px 20px #1b0c1d55;
+  animation: appear 1s ease both;
 }
 
-@keyframes flicker {
-  from { opacity: .7; transform: scale(.9); }
-  to { opacity: 1; transform: scale(1.1); }
+.memory:nth-child(2) { animation-delay: .15s; }
+.memory:nth-child(3) { animation-delay: .3s; }
+.memory:nth-child(4) { animation-delay: .45s; }
+.memory:nth-child(5) { animation-delay: .6s; }
+
+.gallery img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 13px;
 }
 
-.off {
-  animation: none;
-  opacity: .35;
-  filter: grayscale(1);
+.memory p {
+  font-size: 13px;
+  padding: 8px 2px;
+  color: #ffe1ed;
 }
 
-#finalWish {
-  animation: appear 2s ease;
+.memory:last-child {
+  grid-column: 1 / -1;
+}
+
+.memory:last-child img {
+  height: 230px;
 }
 
 @keyframes appear {
@@ -153,12 +154,61 @@ button:active {
   to { opacity: 1; transform: translateY(0); }
 }
 
+.divider {
+  color: #ffbdd5;
+  margin: 18px;
+  letter-spacing: 8px;
+}
+
+.cake {
+  font-size: 115px;
+  margin: 20px;
+  filter: drop-shadow(0 0 25px #ff9fc5);
+  animation: cakeGlow 2s infinite alternate;
+}
+
+@keyframes cakeGlow {
+  from { transform: scale(1); }
+  to { transform: scale(1.07); }
+}
+
+.candles {
+  font-size: 32px;
+  letter-spacing: 8px;
+  margin-top: 10px;
+}
+
+.flame {
+  display: inline-block;
+  animation: flicker .6s infinite alternate;
+}
+
+@keyframes flicker {
+  from { transform: rotate(-7deg) scale(.9); }
+  to { transform: rotate(7deg) scale(1.1); }
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  z-index: 20;
+  pointer-events: none;
+  animation: floatHeart 8s linear forwards;
+}
+
+@keyframes floatHeart {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
 .confetti {
   position: fixed;
-  top: -20px;
-  z-index: 10;
-  animation: fall 4s linear forwards;
+  top: -30px;
+  z-index: 50;
   pointer-events: none;
+  animation: fall 4s linear forwards;
 }
 
 @keyframes fall {
@@ -168,169 +218,366 @@ button:active {
   }
 }
 
+.wish-text {
+  text-align: left;
+  white-space: normal;
+  font-size: 16px;
+  line-height: 2;
+}
+
+.wish-text p {
+  margin-bottom: 17px;
+}
+
+.signature {
+  color: #ffd3e3;
+  font-size: 19px;
+  font-style: italic;
+  margin-top: 20px;
+}
+
 footer {
-  margin-top: 30px;
-  color: #ffdce9;
+  color: #ffd5e5;
   font-size: 13px;
+  margin: 25px 0 10px;
+}
+
+@media(max-width:360px) {
+  .gallery img { height: 145px; }
+  .card { padding: 20px 15px; }
 }
 </style>
 </head>
 
 <body>
 
-<audio id="birthdayMusic" loop>
+<audio id="music" loop>
   <source src="kannada-song.mp3" type="audio/mpeg">
 </audio>
 
+<!-- WELCOME PAGE -->
+
 <section class="page" id="welcome">
-  <div style="font-size:55px">🎀 ✨ 🎀</div>
-  <p class="small">A little surprise made with love</p>
-  <h1>Happy Birthday<br>Nikhila!</h1>
-  <p>Today is not just another day...</p>
-  <p>It's the day someone wonderful came into this world. ❤️</p>
-  <button onclick="startSurprise()">Open Your Surprise 💌</button>
-  <p class="small">Made especially for you ♡</p>
+
+  <div style="font-size:48px">🌸 ✨ 🌸</div>
+
+  <p class="small">A LITTLE SURPRISE MADE WITH LOVE</p>
+
+  <h1>Happy Birthday<br>Nikhila! ❤️</h1>
+
+  <p>
+    Today is all about you,<br>
+    my favourite person. 🫂
+  </p>
+
+  <div class="divider">♡ ♡ ♡</div>
+
+  <p class="small">SOMETHING BEAUTIFUL IS WAITING FOR YOU</p>
+
+  <button onclick="openSurprise()">
+    Open Your Surprise 💌
+  </button>
+
+  <footer>With love, just for you ♡</footer>
+
 </section>
 
+
+<!-- PHOTO AND MEMORIES PAGE -->
+
 <section class="page hidden" id="memories">
-  <h1>For You, Nikhila ❤️</h1>
+
+  <p class="small">A COLLECTION OF LITTLE MOMENTS</p>
+
+  <h1>Our Memories ♡</h1>
 
   <div class="card">
-    <p>Some people make ordinary moments beautiful...</p>
-    <p>And some people become beautiful memories themselves.</p>
+
+    <p>
+      Some moments become memories.<br>
+      Some people become a part of our story.
+    </p>
+
     <div class="gallery">
-  <img class="photo" src="photo1.jpg" alt="Memory 1">
-  <img class="photo" src="photo2.jpg" alt="Memory 2">
-  <img class="photo" src="photo3.jpg" alt="Memory 3">
-  <img class="photo" src="photo4.jpg" alt="Memory 4">
-  <img class="photo" src="photo5.jpg" alt="Memory 5">
+
+      <div class="memory">
+        <img src="photo1.jpg" alt="Memory 1">
+        <p>A beautiful beginning ♡</p>
+      </div>
+
+      <div class="memory">
+        <img src="photo2.jpg" alt="Memory 2">
+        <p>Moments to treasure ✨</p>
+      </div>
+
+      <div class="memory">
+        <img src="photo3.jpg" alt="Memory 3">
+        <p>Endless smiles ❤️</p>
+      </div>
+
+      <div class="memory">
+        <img src="photo4.jpg" alt="Memory 4">
+        <p>Little things, big memories 🌸</p>
+      </div>
+
+      <div class="memory">
+        <img src="photo5.jpg" alt="Memory 5">
+        <p>A memory close to my heart 🫂</p>
+      </div>
+
     </div>
-    <h2>One beautiful soul. A thousand lovely memories. ♡</h2>
-    <p>I'm grateful that life gave me a friend like you.</p>
+
+    <div class="divider">♡ ✨ ♡</div>
+
+    <p>
+      Not every picture needs a perfect moment.
+      Sometimes, the people in them make everything perfect.
+    </p>
+
   </div>
 
   <button onclick="playMusic()">🎵 Play Kannada Music</button>
-  <button onclick="showCake()">Continue to your surprise 🎂</button>
+
+  <button onclick="showWish()">
+    A Little Message For You 💗
+  </button>
+
 </section>
 
-<section class="page hidden" id="cakeSection">
-  <p class="small">Make a wish. This moment is yours.</p>
-  <h1>Your Birthday Cake! 🎂</h1>
+
+<!-- BIRTHDAY WISH PAGE -->
+
+<section class="page hidden" id="wish">
+
+  <p class="small">WORDS FROM MY HEART</p>
+
+  <h1>For My Favourite Person ❤️</h1>
 
   <div class="card">
-    <div id="flames">
-      <span class="candle">🕯️</span>
-      <span class="candle">🕯️</span>
-      <span class="candle">🕯️</span>
+
+    <div class="wish-text">
+
+      <h2 style="text-align:center">
+        Happy Birthday to my favourite person! ❤️🎂
+      </h2>
+
+      <p>
+        Life feels a little more beautiful with a friend like you in it.
+        You're not just my bestie; you're one of those rare souls who
+        make ordinary moments unforgettable. Thank you for all the
+        smiles, silly memories, endless conversations and beautiful moments.
+      </p>
+
+      <p>
+        May your life be filled with endless happiness, unexpected
+        blessings, success and everything your heart silently wishes for.
+        Never stop smiling, never stop shining, and always stay the
+        wonderful person you are.
+      </p>
+
+      <p>
+        No matter where life takes us, you'll always have a special
+        place in my heart. 🫂❤️
+      </p>
+
+      <h2 style="text-align:center">
+        Happy Birthday, Bestie! Love you loads! 🥳✨
+      </h2>
+
     </div>
 
-    <div class="cake">🎂</div>
-
-    <h2>Three wishes. Endless happiness.</h2>
-    <p>Close your eyes, make a wish...</p>
-    <p>And blow out your candles! 💗</p>
-
-    <button onclick="blowCandles()">🌬️ Blow the candles!</button>
-    <p class="small">Tap the button to blow out the candles.</p>
   </div>
+
+  <button onclick="showCake()">
+    One Last Surprise 🎂
+  </button>
+
 </section>
+
+
+<!-- CAKE SURPRISE PAGE -->
+
+<section class="page hidden" id="cakePage">
+
+  <p class="small">THIS MOMENT IS ALL YOURS</p>
+
+  <h1>Make A Wish! 🎂</h1>
+
+  <div class="card">
+
+    <p>
+      Close your eyes, Nikhila.<br>
+      Think of something your heart truly wishes for.
+    </p>
+
+    <div class="candles" id="candles">
+      <span class="flame">🕯️</span>
+      <span class="flame">🕯️</span>
+      <span class="flame">🕯️</span>
+    </div>
+
+    <div class="cake" id="cake">🎂</div>
+
+    <h2>Your special birthday cake!</h2>
+
+    <p>
+      Take a deep breath...<br>
+      And blow your candles! 🌬️
+    </p>
+
+    <button onclick="blowCandles()">
+      🌬️ Blow The Candles
+    </button>
+
+    <p class="small">
+      Tap the button to blow out your candles.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- FINAL SURPRISE PAGE -->
 
 <section class="page hidden" id="ending">
-  <div style="font-size:60px">🎉 💖 🎉</div>
-  <h1>Make a Wish, Nikhila!</h1>
 
-  <div class="card" id="finalWish">
-    <h2>To My Dearest Friend ❤️</h2>
+  <div style="font-size:60px">🎉 💖 🎉</div>
+
+  <h1>Happy Birthday,<br>Nikhila!</h1>
+
+  <div class="card">
+
+    <h2>Your wish is on its way... ✨</h2>
+
     <p>
-      May your life be filled with the kind of happiness
-      that stays, the kind of love that comforts,
-      and the kind of dreams that come true.
+      May every new chapter of your life
+      be more beautiful than the last.
     </p>
-    <br>
+
+    <div class="divider">♡ ♡ ♡</div>
+
     <p>
-      Never stop smiling, never stop dreaming,
-      and never forget how special you are.
+      Thank you for being you.
+      Thank you for being my bestie.
+      And thank you for making life a little more beautiful.
     </p>
+
     <br>
-    <h2>Happy Birthday, Nikhila! 🎂</h2>
-    <p>
-      The world became a little more beautiful
-      on the day you were born.
+
+    <h2>Keep smiling, always! ❤️</h2>
+
+    <p class="signature">
+      Forever your friend. 🫂
     </p>
-    <br>
-    <p>With lots of love and warm wishes... ❤️</p>
+
   </div>
 
-  <button onclick="playMusic()">🎵 Play Music Again</button>
-  <footer>Made with love, just for you. ♡</footer>
+  <button onclick="playMusic()">
+    🎵 Play Music Again
+  </button>
+
+  <footer>
+    Made with love, for someone truly special. ♡
+  </footer>
+
 </section>
 
-<script>
-const music = document.getElementById("birthdayMusic");
 
-function show(id) {
+<script>
+
+const music = document.getElementById("music");
+
+function showPage(id) {
   document.querySelectorAll(".page").forEach(page => {
     page.classList.add("hidden");
   });
+
   document.getElementById(id).classList.remove("hidden");
-  window.scrollTo(0, 0);
+  window.scrollTo({top:0,behavior:"smooth"});
 }
 
-function startSurprise() {
-  show("memories");
+function openSurprise() {
+  showPage("memories");
   playMusic();
 }
 
 function playMusic() {
   music.play().catch(() => {
-    alert("Tap Play Music once more to start your Kannada song.");
+    alert("Please tap Play Music again to start your Kannada song.");
   });
+}
+
+function showWish() {
+  showPage("wish");
 }
 
 function showCake() {
-  show("cakeSection");
+  showPage("cakePage");
 }
 
 function blowCandles() {
-  document.querySelectorAll(".candle").forEach(candle => {
-    candle.classList.add("off");
-    candle.textContent = "💨";
-  });
 
-  document.querySelector(".cake").textContent = "🎂✨";
+  document.getElementById("candles").innerHTML = "💨 💨 💨";
+
+  document.getElementById("cake").textContent = "🎂✨";
+
   confetti();
-  
+
   setTimeout(() => {
-    show("ending");
-  }, 1800);
+    showPage("ending");
+    confetti();
+  },1800);
 }
 
 function confetti() {
-  const symbols = ["💖", "✨", "🎉", "🌸", "💕", "⭐"];
 
-  for (let i = 0; i < 45; i++) {
+  const symbols = ["💖","✨","🎉","🌸","💕","⭐","🎊"];
+
+  for(let i=0;i<65;i++) {
+
     const item = document.createElement("div");
+
     item.className = "confetti";
-    item.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-    item.style.left = Math.random() * 100 + "vw";
-    item.style.animationDuration = (2 + Math.random() * 3) + "s";
-    item.style.fontSize = (15 + Math.random() * 20) + "px";
+
+    item.textContent =
+      symbols[Math.floor(Math.random()*symbols.length)];
+
+    item.style.left = Math.random()*100 + "vw";
+
+    item.style.animationDuration =
+      (2+Math.random()*3) + "s";
+
+    item.style.fontSize =
+      (15+Math.random()*22) + "px";
+
     document.body.appendChild(item);
 
-    setTimeout(() => item.remove(), 5000);
+    setTimeout(() => item.remove(),5000);
   }
 }
 
 setInterval(() => {
+
   const heart = document.createElement("div");
+
   heart.className = "heart";
-  heart.textContent = ["❤️", "💕", "✨", "🌸"][Math.floor(Math.random() * 4)];
-  heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+  heart.textContent =
+    ["❤️","💕","✨","🌸","💗"]
+    [Math.floor(Math.random()*5)];
+
+  heart.style.left = Math.random()*100 + "vw";
+
+  heart.style.fontSize =
+    (15+Math.random()*22) + "px";
+
   document.body.appendChild(heart);
 
-  setTimeout(() => heart.remove(), 8000);
-}, 700);
+  setTimeout(() => heart.remove(),8000);
+
+},700);
+
 </script>
 
 </body>
