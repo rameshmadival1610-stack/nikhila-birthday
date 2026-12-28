@@ -1,116 +1,322 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#fff0f5">
-<title>For Nikhila 💗 | A Little Birthday Surprise</title>
+<title>Happy Birthday Nikhila ❤️</title>
+
 <style>
-:root{--pink:#f7a8c4;--rose:#e879a5;--ink:#563b4a;--cream:#fff8fb}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
-button{font:inherit;cursor:pointer}
-.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:35px 20px;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 20%,#ffe0eb,transparent 35%),radial-gradient(circle at 80% 75%,#f9d5e5,transparent 35%),linear-gradient(135deg,#fff8fb,#ffeaf2)}
-.hero-inner{max-width:760px;z-index:2}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:12px Arial,sans-serif;color:#b75b82}
-h1{font-size:clamp(3.3rem,12vw,7rem);line-height:.95;margin:18px 0;color:#c85d8b;font-weight:normal}
-.hero p{font-size:clamp(1.05rem,3vw,1.35rem);line-height:1.7;max-width:570px;margin:20px auto}
-.pill{border:1px solid #e9a2bd;background:#fff9fc;color:#a84e78;border-radius:99px;padding:13px 22px;margin:8px;box-shadow:0 8px 25px #d98ba322}
-.primary{background:#d96f9b;color:white;border:0}.scroll{display:block;margin-top:30px;color:#a75c7b;font:12px Arial,sans-serif;letter-spacing:.16em}
-.heart{position:absolute;color:#e78bb0;opacity:.35;animation:float 7s ease-in-out infinite;font-size:26px}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-30px) rotate(10deg)}}
-section{padding:78px 20px}.wrap{max-width:1000px;margin:auto}.section-kicker{text-align:center;color:#bd7191;font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
-h2{text-align:center;font-size:clamp(2rem,6vw,3.3rem);font-weight:normal;color:#bd5f89;margin:12px 0 18px}
-.intro{text-align:center;max-width:680px;margin:0 auto 38px;line-height:1.8;font-size:1.1rem}
-.note{background:#fff;border:1px solid #f4d6e2;border-radius:24px;padding:30px;max-width:760px;margin:auto;box-shadow:0 14px 45px #c9789820;line-height:1.9;font-size:1.12rem}
-.note .signature{text-align:right;color:#c45e89;font-style:italic;margin-top:22px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.photo{background:white;border:1px solid #f3d5e1;border-radius:20px;padding:10px;box-shadow:0 12px 30px #b86b8618}
-.photo img{width:100%;height:260px;object-fit:cover;border-radius:14px;background:linear-gradient(135deg,#ffe1ed,#f8c8dc)}
-.photo p{text-align:center;margin:12px 4px 5px;color:#a65c7c;font-style:italic}
-.timeline{max-width:700px;margin:auto;border-left:2px solid #edb5cb;padding-left:25px}
-.moment{position:relative;margin:25px 0;padding:18px 20px;background:#fff;border-radius:16px;line-height:1.7}
-.moment:before{content:"♡";position:absolute;left:-38px;top:16px;color:#d66d99;font-size:22px}
-.final{background:linear-gradient(145deg,#fbe0eb,#fff4f8);text-align:center}
-.big-heart{font-size:58px;color:#d96f9b;animation:pulse 1.5s infinite}
-@keyframes pulse{50%{transform:scale(1.18)}}
-footer{text-align:center;padding:30px;color:#b77b94;font:12px Arial,sans-serif}
-.surprise{display:none;max-width:700px;margin:25px auto 0;background:#fff;border-radius:24px;padding:30px;line-height:1.9;box-shadow:0 12px 35px #b86b8620}
-.surprise.show{display:block;animation:rise .8s ease}
-@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
-.music-note{font:13px Arial,sans-serif;color:#9d6a80;margin-top:14px}
-@media(max-width:700px){.gallery{grid-template-columns:1fr}.photo img{height:300px}.note{padding:23px}}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(145deg, #210b24, #682c50, #a34e72);
+  overflow-x: hidden;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 35px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 9vw, 3.7rem);
+  color: #ffd8e7;
+  text-shadow: 0 0 20px #ff8ab9;
+  margin: 15px 0;
+}
+
+h2 {
+  color: #ffe0eb;
+  margin: 18px 0;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 14px 25px;
+  margin: 12px 5px;
+  font-size: 16px;
+  background: #ffb6d0;
+  color: #4b1734;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 20px #17081766;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  padding: 24px;
+  margin: 18px auto;
+  border: 1px solid #ffffff55;
+  border-radius: 24px;
+  background: #ffffff16;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 35px #16081766;
+}
+
+.photo {
+  width: min(270px, 85%);
+  height: 320px;
+  object-fit: cover;
+  border-radius: 22px;
+  border: 4px solid #ffd5e5;
+  box-shadow: 0 0 25px #ff9cbd88;
+  margin: 18px auto;
+}
+
+.small {
+  font-size: 14px;
+  color: #ffe1eb;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: floatUp 8s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.cake {
+  font-size: 110px;
+  margin: 15px;
+  filter: drop-shadow(0 0 20px #ffb2cf);
+}
+
+.candle {
+  font-size: 30px;
+  display: inline-block;
+  animation: flicker .7s infinite alternate;
+}
+
+@keyframes flicker {
+  from { opacity: .7; transform: scale(.9); }
+  to { opacity: 1; transform: scale(1.1); }
+}
+
+.off {
+  animation: none;
+  opacity: .35;
+  filter: grayscale(1);
+}
+
+#finalWish {
+  animation: appear 2s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.confetti {
+  position: fixed;
+  top: -20px;
+  z-index: 10;
+  animation: fall 4s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  margin-top: 30px;
+  color: #ffdce9;
+  font-size: 13px;
+}
 </style>
 </head>
+
 <body>
-<header class="hero">
-  <span class="heart" style="top:12%;left:12%">♡</span><span class="heart" style="top:24%;right:13%;animation-delay:1s">✦</span><span class="heart" style="bottom:16%;left:18%;animation-delay:2s">♡</span><span class="heart" style="bottom:20%;right:16%;animation-delay:3s">✧</span>
-  <div class="hero-inner">
-    <div class="eyebrow">a little something made just for you</div>
-    <h1>Happy Birthday,<br>Nikhila</h1>
-    <p>For the girl who makes ordinary days feel a little more magical. Today, this tiny corner of the internet is all yours. 💗</p>
-    <button class="pill primary" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ♡</button>
-    <div class="music-note">A Kannada melody makes this moment even sweeter — tap play below.</div>
-    <button class="pill" id="musicBtn" onclick="toggleMusic()">♫ Play birthday melody</button>
-    <audio id="song" loop><source src="kannada-song.mp3" type="audio/mpeg"></audio>
-    <span class="scroll">SCROLL DOWN FOR YOUR SURPRISE ↓</span>
-  </div>
-</header>
 
-<section id="letter"><div class="wrap">
-  <div class="section-kicker">a note from my heart</div><h2>To my dearest Nikhila</h2>
-  <p class="intro">Some people come into our lives and quietly make everything brighter. You are one of those people.</p>
-  <div class="note">
-    Happy Birthday, Nikhila! 💕<br><br>
-    I hope you never forget how special you are. Thank you for the laughter, the silly conversations, the little memories and the comfort of having someone like you in my life.<br><br>
-    May this new chapter bring you the kind of happiness that stays, dreams that come true, people who cherish you, and countless reasons to smile. Even on the days when life feels difficult, I hope you remember that you are loved, appreciated and capable of beautiful things.<br><br>
-    Here's to more memories, more laughter and a friendship that keeps growing with time. Keep being your lovely, one-of-a-kind self.
-    <div class="signature">With lots of love, your bestie ♡</div>
-  </div>
-</div></section>
+<audio id="birthdayMusic" loop>
+  <source src="kannada-song.mp3" type="audio/mpeg">
+</audio>
 
-<section style="background:#fff3f8"><div class="wrap">
-  <div class="section-kicker">little moments, big memories</div><h2>Our memory lane 📸</h2>
-  <p class="intro">A few snapshots of the moments that deserve to stay forever. Replace these three pictures with your favourite photos together.</p>
-  <div class="gallery">
-    <div class="photo">
-        <img src="photo1.jpg" alt="A favourite memory with Nikhila">
-        <p>One for the memories ♡</p>
+<section class="page" id="welcome">
+  <div style="font-size:55px">🎀 ✨ 🎀</div>
+  <p class="small">A little surprise made with love</p>
+  <h1>Happy Birthday<br>Nikhila!</h1>
+  <p>Today is not just another day...</p>
+  <p>It's the day someone wonderful came into this world. ❤️</p>
+  <button onclick="startSurprise()">Open Your Surprise 💌</button>
+  <p class="small">Made especially for you ♡</p>
+</section>
+
+<section class="page hidden" id="memories">
+  <h1>For You, Nikhila ❤️</h1>
+
+  <div class="card">
+    <p>Some people make ordinary moments beautiful...</p>
+    <p>And some people become beautiful memories themselves.</p>
+    <img class="photo" src="photo1.jpg"
+         alt="A special memory with Nikhila">
+    <h2>One beautiful soul. A thousand lovely memories. ♡</h2>
+    <p>I'm grateful that life gave me a friend like you.</p>
+  </div>
+
+  <button onclick="playMusic()">🎵 Play Kannada Music</button>
+  <button onclick="showCake()">Continue to your surprise 🎂</button>
+</section>
+
+<section class="page hidden" id="cakeSection">
+  <p class="small">Make a wish. This moment is yours.</p>
+  <h1>Your Birthday Cake! 🎂</h1>
+
+  <div class="card">
+    <div id="flames">
+      <span class="candle">🕯️</span>
+      <span class="candle">🕯️</span>
+      <span class="candle">🕯️</span>
     </div>
-  </div>
-</div></section>
 
-<section><div class="wrap">
-  <div class="section-kicker">a few things I wish for you</div><h2>Your next chapter ✨</h2>
-  <div class="timeline">
-    <div class="moment"><b>More laughter</b><br>May your days be filled with the kind of laughter that makes your cheeks hurt.</div>
-    <div class="moment"><b>Beautiful beginnings</b><br>May every new door lead you closer to the life you've been dreaming of.</div>
-    <div class="moment"><b>Gentle days</b><br>May you find peace in little things and strength whenever you need it.</div>
-    <div class="moment"><b>People who stay</b><br>May you always be surrounded by hearts that value you exactly as you are.</div>
-  </div>
-</div></section>
+    <div class="cake">🎂</div>
 
-<section class="final"><div class="wrap">
-  <div class="big-heart">♡</div><div class="section-kicker">one last thing...</div><h2>A little surprise for you</h2>
-  <p class="intro">Because your birthday deserves one more smile. Ready?</p>
-  <button class="pill primary" onclick="reveal()">Tap to reveal your surprise 🎁</button>
-  <div class="surprise" id="surprise">
-    <div style="font-size:2.2rem">🎂🌸💗</div>
-    <h2 style="font-size:2rem">You are one of a kind, Nikhila.</h2>
-    No website, gift or message could ever fit all the good wishes I have for you. I just hope this little surprise reminds you that your presence makes a difference. Keep shining, keep dreaming, and never stop being you.<br><br>
-    <b>Happy Birthday once again, bestie! Here's to a beautiful year ahead. 🥂</b>
+    <h2>Three wishes. Endless happiness.</h2>
+    <p>Close your eyes, make a wish...</p>
+    <p>And blow out your candles! 💗</p>
+
+    <button onclick="blowCandles()">🌬️ Blow the candles!</button>
+    <p class="small">Tap the button to blow out the candles.</p>
   </div>
-</div></section>
-<footer>Made with ♡, just for Nikhila · Happy Birthday!</footer>
+</section>
+
+<section class="page hidden" id="ending">
+  <div style="font-size:60px">🎉 💖 🎉</div>
+  <h1>Make a Wish, Nikhila!</h1>
+
+  <div class="card" id="finalWish">
+    <h2>To My Dearest Friend ❤️</h2>
+    <p>
+      May your life be filled with the kind of happiness
+      that stays, the kind of love that comforts,
+      and the kind of dreams that come true.
+    </p>
+    <br>
+    <p>
+      Never stop smiling, never stop dreaming,
+      and never forget how special you are.
+    </p>
+    <br>
+    <h2>Happy Birthday, Nikhila! 🎂</h2>
+    <p>
+      The world became a little more beautiful
+      on the day you were born.
+    </p>
+    <br>
+    <p>With lots of love and warm wishes... ❤️</p>
+  </div>
+
+  <button onclick="playMusic()">🎵 Play Music Again</button>
+  <footer>Made with love, just for you. ♡</footer>
+</section>
+
 <script>
-function toggleMusic(){
- const a=document.getElementById('song'),b=document.getElementById('musicBtn');
- if(a.paused){a.play().then(()=>b.textContent='♫ Pause birthday melody').catch(()=>alert('Please upload kannada-song.mp3 in the main repository folder.')}
- else{a.pause();b.textContent='♫ Play birthday melody'}
+const music = document.getElementById("birthdayMusic");
+
+function show(id) {
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.add("hidden");
+  });
+  document.getElementById(id).classList.remove("hidden");
+  window.scrollTo(0, 0);
 }
-function reveal(){
- document.getElementById('surprise').classList.add('show');
- for(let i=0;i<24;i++){let e=document.createElement('span');e.textContent=['♡','✦','🌸','💗'][i%4];e.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:-30px;font-size:${18+Math.random()*18}px;z-index:10;pointer-events:none;animation:fall ${2+Math.random()*2}s linear forwards`;document.body.appendChild(e);setTimeout(()=>e.remove(),4200)}
+
+function startSurprise() {
+  show("memories");
+  playMusic();
 }
-const style=document.createElement('style');style.textContent='@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}';document.head.appendChild(style);
+
+function playMusic() {
+  music.play().catch(() => {
+    alert("Tap Play Music once more to start your Kannada song.");
+  });
+}
+
+function showCake() {
+  show("cakeSection");
+}
+
+function blowCandles() {
+  document.querySelectorAll(".candle").forEach(candle => {
+    candle.classList.add("off");
+    candle.textContent = "💨";
+  });
+
+  document.querySelector(".cake").textContent = "🎂✨";
+  confetti();
+  
+  setTimeout(() => {
+    show("ending");
+  }, 1800);
+}
+
+function confetti() {
+  const symbols = ["💖", "✨", "🎉", "🌸", "💕", "⭐"];
+
+  for (let i = 0; i < 45; i++) {
+    const item = document.createElement("div");
+    item.className = "confetti";
+    item.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.animationDuration = (2 + Math.random() * 3) + "s";
+    item.style.fontSize = (15 + Math.random() * 20) + "px";
+    document.body.appendChild(item);
+
+    setTimeout(() => item.remove(), 5000);
+  }
+}
+
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.textContent = ["❤️", "💕", "✨", "🌸"][Math.floor(Math.random() * 4)];
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 8000);
+}, 700);
 </script>
-</body></html>
+
+</body>
+</html>
