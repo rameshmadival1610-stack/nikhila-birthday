@@ -5,14 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#fff0f5">
-<title>For Nikhila 💗 | From Ramesh</title>
+<title>For Nikhila 💗 | A Birthday Surprise</title>
 
 <style>
 :root {
   --pink:#f7a8c4;
   --rose:#d95783;
   --deep:#78334e;
-  --cream:#fff8f5;
   --gold:#e2bd78;
 }
 
@@ -38,31 +37,67 @@ button {
   font-size:15px;
   cursor:pointer;
   box-shadow:0 7px 20px #b84f7133;
-  transition:.3s;
 }
 
-button:active { transform:scale(.96); }
+button:active { transform:scale(.97); }
 
-h1,h2,p { line-height:1.6; }
+input {
+  width:100%;
+  padding:15px;
+  border:1px solid #e8b4c7;
+  border-radius:12px;
+  text-align:center;
+  font-size:17px;
+  color:#78334e;
+  background:#fff;
+  outline:none;
+  margin:12px 0;
+}
 
-#intro {
+#lockScreen {
   min-height:100vh;
   display:flex;
   flex-direction:column;
-  justify-content:center;
   align-items:center;
-  padding:28px 20px;
-  position:relative;
+  justify-content:center;
+  padding:25px 20px;
   background:
     radial-gradient(circle at 20% 20%,#ffffffaa,transparent 30%),
     linear-gradient(145deg,#ffe4ec,#f9bfd1,#fff5ec);
 }
 
-#intro h1 {
-  font-size:clamp(40px,10vw,68px);
-  margin:12px 0;
+.lock-card {
+  max-width:390px;
+  width:100%;
+  background:#ffffffd9;
+  border:1px solid #f2c3d3;
+  border-radius:25px;
+  padding:30px 23px;
+  box-shadow:0 15px 45px #9c456b25;
+}
+
+.lock-icon {
+  font-size:65px;
+  margin:12px;
+  animation:heartbeat 1.5s infinite;
+}
+
+#lockScreen h1 {
+  font-size:35px;
   color:#a83f68;
-  text-shadow:2px 3px 10px white;
+  margin:8px 0;
+}
+
+.lock-subtitle {
+  font-size:16px;
+  line-height:1.8;
+  color:#794357;
+}
+
+#errorMessage {
+  color:#c32d59;
+  font-size:14px;
+  min-height:22px;
 }
 
 .eyebrow {
@@ -70,6 +105,23 @@ h1,h2,p { line-height:1.6; }
   text-transform:uppercase;
   font-size:11px;
   color:#a34c6d;
+}
+
+#intro {
+  min-height:100vh;
+  display:none;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:28px 20px;
+  background:linear-gradient(145deg,#ffe4ec,#f9bfd1,#fff5ec);
+}
+
+#intro h1 {
+  font-size:clamp(40px,10vw,68px);
+  margin:12px 0;
+  color:#a83f68;
+  text-shadow:2px 3px 10px white;
 }
 
 .subtitle {
@@ -112,6 +164,7 @@ h1,h2,p { line-height:1.6; }
   max-width:550px;
   margin:auto;
   font-size:17px;
+  line-height:1.8;
   color:#78485a;
 }
 
@@ -129,7 +182,6 @@ h1,h2,p { line-height:1.6; }
   border-radius:5px;
   box-shadow:0 8px 24px #793d5420;
   transform:rotate(-2deg);
-  transition:.3s;
 }
 
 .photo-card:nth-child(even) { transform:rotate(2deg); }
@@ -249,11 +301,6 @@ footer {
   }
 }
 
-.sparkle {
-  color:#c18a43;
-  font-size:22px;
-}
-
 @media(max-width:420px) {
   .photo-card img { height:150px; }
   .letter { padding:20px 16px; }
@@ -262,6 +309,49 @@ footer {
 </head>
 
 <body>
+
+<!-- PASSWORD LOCK SCREEN -->
+<section id="lockScreen">
+  <div class="lock-card">
+
+    <div class="eyebrow">A secret birthday surprise</div>
+
+    <div class="lock-icon">🔐</div>
+
+    <h1>Hey Nikhila! 💗</h1>
+
+    <p class="lock-subtitle">
+      Someone special has created a little world
+      filled with memories, love and surprises just for you.
+    </p>
+
+    <p style="font-size:35px;">🌹✨💌</p>
+
+    <p style="color:#a83f68;">
+      Enter your secret password to unlock your gift
+    </p>
+
+    <input
+      type="password"
+      id="passwordInput"
+      placeholder="Enter your secret password"
+      autocomplete="off"
+      onkeydown="if(event.key==='Enter') unlockSurprise()"
+    >
+
+    <button onclick="unlockSurprise()" style="width:100%;">
+      Unlock My Birthday Surprise 💝
+    </button>
+
+    <p id="errorMessage"></p>
+
+    <p style="font-size:14px;color:#a34c6d;">
+      A special gift made with love by<br>
+      <strong>Ramesh ❤️</strong>
+    </p>
+
+  </div>
+</section>
 
 <!-- OPENING SURPRISE -->
 <section id="intro">
@@ -274,7 +364,7 @@ footer {
     Today, this little world is all yours.
   </p>
 
-  <p class="sparkle">✧ ✦ ✧</p>
+  <p style="font-size:25px;color:#c18a43;">✧ ✦ ✧</p>
 
   <button onclick="openSurprise()">
     Open Your Surprise 💌
@@ -308,6 +398,7 @@ footer {
   <div class="small-line"></div>
 
   <div class="gallery">
+
     <div class="photo-card">
       <img src="photo1.jpg" alt="Memory one">
       <p>A moment to remember 💕</p>
@@ -332,6 +423,7 @@ footer {
       <img src="photo5.jpg" alt="Memory five">
       <p>And many more memories to come 💗</p>
     </div>
+
   </div>
 </section>
 
@@ -496,14 +588,32 @@ footer {
 </section>
 
 <script>
-const intro = document.getElementById("intro");
+
+function unlockSurprise() {
+  const entered = document.getElementById("passwordInput").value;
+  const correctPassword = "Nikhila iloveyou";
+
+  if (entered === correctPassword) {
+    document.getElementById("lockScreen").style.display = "none";
+    document.getElementById("intro").style.display = "flex";
+    window.scrollTo(0,0);
+    createHearts();
+  } else {
+    document.getElementById("errorMessage").innerText =
+      "Oops! That's not the secret password. Try again, Nikhila! 💗";
+
+    document.getElementById("passwordInput").value = "";
+    document.getElementById("passwordInput").focus();
+  }
+}
+
 const main = document.getElementById("main");
 const finalPage = document.getElementById("final");
 const song = document.getElementById("song");
 const musicButton = document.getElementById("musicButton");
 
 function openSurprise() {
-  intro.style.display = "none";
+  document.getElementById("intro").style.display = "none";
   main.style.display = "block";
   window.scrollTo(0,0);
   createHearts();
@@ -575,6 +685,7 @@ function launchConfetti() {
     setTimeout(() => el.remove(),8500);
   }
 }
+
 </script>
 
 </body>
