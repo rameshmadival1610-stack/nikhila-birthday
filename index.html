@@ -51,7 +51,7 @@ footer{text-align:center;padding:30px;color:#b77b94;font:12px Arial,sans-serif}
     <button class="pill primary" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ♡</button>
     <div class="music-note">A Kannada melody makes this moment even sweeter — tap play below.</div>
     <button class="pill" id="musicBtn" onclick="toggleMusic()">♫ Play birthday melody</button>
-    <audio id="song" loop><source src="music/kannada-song.mp3" type="audio/mpeg"></audio>
+    <audio id="song" loop><source src="kannada-song.mp3" type="audio/mpeg"></audio>
     <span class="scroll">SCROLL DOWN FOR YOUR SURPRISE ↓</span>
   </div>
 </header>
@@ -72,9 +72,10 @@ footer{text-align:center;padding:30px;color:#b77b94;font:12px Arial,sans-serif}
   <div class="section-kicker">little moments, big memories</div><h2>Our memory lane 📸</h2>
   <p class="intro">A few snapshots of the moments that deserve to stay forever. Replace these three pictures with your favourite photos together.</p>
   <div class="gallery">
-    <div class="photo"><img src="photos/photo1.jpg" alt="A favourite memory with Nikhila"><p>One for the memories ♡</p></div>
-    <div class="photo"><img src="photos/photo2.jpg" alt="A happy moment with Nikhila"><p>Smiles we'll always keep ✨</p></div>
-    <div class="photo"><img src="photos/photo3.jpg" alt="A special moment with Nikhila"><p>More moments like these 🌷</p></div>
+    <div class="photo">
+        <img src="photo1.jpg" alt="A favourite memory with Nikhila">
+        <p>One for the memories ♡</p>
+    </div>
   </div>
 </div></section>
 
@@ -103,7 +104,7 @@ footer{text-align:center;padding:30px;color:#b77b94;font:12px Arial,sans-serif}
 <script>
 function toggleMusic(){
  const a=document.getElementById('song'),b=document.getElementById('musicBtn');
- if(a.paused){a.play().then(()=>b.textContent='♫ Pause birthday melody').catch(()=>alert('Add your Kannada song as music/kannada-song.mp3, then try again.'))}
+ if(a.paused){a.play().then(()=>b.textContent='♫ Pause birthday melody').catch(()=>alert('Please upload kannada-song.mp3 in the main repository folder.')}
  else{a.pause();b.textContent='♫ Play birthday melody'}
 }
 function reveal(){
