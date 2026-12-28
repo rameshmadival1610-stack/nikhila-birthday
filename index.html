@@ -6,11 +6,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday Nikhila ❤️</title>
 
-<style>
-* {
-  box-sizing: border-box;
+</style>
+  </style>:.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 20px auto;
+  max-width: 430px;
+}
+
+.gallery .photo {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
   margin: 0;
-  padding: 0;
+  border-radius: 16px;
 }
 
 body {
@@ -188,8 +198,13 @@ footer {
   <div class="card">
     <p>Some people make ordinary moments beautiful...</p>
     <p>And some people become beautiful memories themselves.</p>
-    <img class="photo" src="photo1.jpg"
-         alt="A special memory with Nikhila">
+    <div class="gallery">
+  <img class="photo" src="photo1.jpg" alt="Memory 1">
+  <img class="photo" src="photo2.jpg" alt="Memory 2">
+  <img class="photo" src="photo3.jpg" alt="Memory 3">
+  <img class="photo" src="photo4.jpg" alt="Memory 4">
+  <img class="photo" src="photo5.jpg" alt="Memory 5">
+    </div>
     <h2>One beautiful soul. A thousand lovely memories. ♡</h2>
     <p>I'm grateful that life gave me a friend like you.</p>
   </div>
