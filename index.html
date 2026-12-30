@@ -14,11 +14,8 @@
   --deep:#78334e;
   --gold:#e2bd78;
 }
-
-* { box-sizing:border-box; }
-
-html { scroll-behavior:smooth; }
-
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
 body {
   margin:0;
   font-family:Georgia,'Times New Roman',serif;
@@ -27,7 +24,6 @@ body {
   text-align:center;
   overflow-x:hidden;
 }
-
 button {
   border:0;
   border-radius:30px;
@@ -38,9 +34,7 @@ button {
   cursor:pointer;
   box-shadow:0 7px 20px #b84f7133;
 }
-
-button:active { transform:scale(.97); }
-
+button:active {transform:scale(.97)}
 input {
   width:100%;
   padding:15px;
@@ -49,23 +43,24 @@ input {
   text-align:center;
   font-size:17px;
   color:#78334e;
-  background:#fff;
-  outline:none;
+  background:white;
   margin:12px 0;
 }
-
-#lockScreen {
+.eyebrow {
+  letter-spacing:4px;
+  text-transform:uppercase;
+  font-size:11px;
+  color:#a34c6d;
+}
+#lockScreen,#letterGate,#intro {
   min-height:100vh;
   display:flex;
   flex-direction:column;
   align-items:center;
   justify-content:center;
   padding:25px 20px;
-  background:
-    radial-gradient(circle at 20% 20%,#ffffffaa,transparent 30%),
-    linear-gradient(145deg,#ffe4ec,#f9bfd1,#fff5ec);
+  background:linear-gradient(145deg,#ffe4ec,#f9bfd1,#fff5ec);
 }
-
 .lock-card {
   max-width:390px;
   width:100%;
@@ -75,91 +70,103 @@ input {
   padding:30px 23px;
   box-shadow:0 15px 45px #9c456b25;
 }
-
 .lock-icon {
   font-size:65px;
   margin:12px;
   animation:heartbeat 1.5s infinite;
 }
-
 #lockScreen h1 {
   font-size:35px;
   color:#a83f68;
-  margin:8px 0;
 }
-
 .lock-subtitle {
   font-size:16px;
   line-height:1.8;
   color:#794357;
 }
-
 #errorMessage {
   color:#c32d59;
   font-size:14px;
   min-height:22px;
 }
-
-.eyebrow {
-  letter-spacing:4px;
-  text-transform:uppercase;
-  font-size:11px;
-  color:#a34c6d;
+#letterGate {display:none}
+.envelope-area {
+  width:100%;
+  max-width:420px;
+  background:#ffffffd9;
+  border:1px solid #f1c1d0;
+  border-radius:25px;
+  padding:35px 22px;
+  box-shadow:0 15px 45px #9c456b25;
 }
-
-#intro {
-  min-height:100vh;
+.envelope {
+  font-size:105px;
+  margin:20px 0;
+  cursor:pointer;
+  animation:float 3s ease-in-out infinite;
+}
+#letterContent {
   display:none;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  padding:28px 20px;
-  background:linear-gradient(145deg,#ffe4ec,#f9bfd1,#fff5ec);
+  background:#fffaf5;
+  border:1px solid #e9c6a0;
+  border-radius:16px;
+  padding:24px 19px;
+  margin:20px 0;
+  text-align:left;
+  line-height:1.9;
+  animation:fadeIn 1.5s ease;
 }
-
+#letterContent p {font-size:16px}
+#letterContent .sign {
+  text-align:right;
+  color:#b84d73;
+  font-style:italic;
+}
+#intro {
+  display:none;
+}
 #intro h1 {
   font-size:clamp(40px,10vw,68px);
   margin:12px 0;
   color:#a83f68;
   text-shadow:2px 3px 10px white;
 }
-
 .subtitle {
   font-size:17px;
   max-width:340px;
   color:#794357;
 }
-
 .heart {
   font-size:52px;
   animation:heartbeat 1.5s infinite;
 }
-
 @keyframes heartbeat {
-  50% { transform:scale(1.2); }
+  50% {transform:scale(1.2)}
 }
-
-#main { display:none; }
-
+@keyframes float {
+  50% {transform:translateY(-10px)}
+}
+@keyframes fadeIn {
+  from {opacity:0;transform:translateY(15px)}
+  to {opacity:1;transform:translateY(0)}
+}
+#main {display:none}
 .section {
   padding:55px 18px;
   max-width:850px;
   margin:auto;
 }
-
 .section h2 {
   font-size:29px;
   color:#a83f68;
   margin-bottom:10px;
 }
-
 .small-line {
   width:65px;
   height:2px;
   background:var(--gold);
   margin:15px auto 28px;
 }
-
 .intro-text {
   max-width:550px;
   margin:auto;
@@ -167,7 +174,6 @@ input {
   line-height:1.8;
   color:#78485a;
 }
-
 .gallery {
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -175,7 +181,6 @@ input {
   max-width:650px;
   margin:30px auto;
 }
-
 .photo-card {
   background:white;
   padding:9px 9px 17px;
@@ -183,28 +188,23 @@ input {
   box-shadow:0 8px 24px #793d5420;
   transform:rotate(-2deg);
 }
-
-.photo-card:nth-child(even) { transform:rotate(2deg); }
-
+.photo-card:nth-child(even) {transform:rotate(2deg)}
 .photo-card img {
   width:100%;
   height:190px;
   object-fit:cover;
   border-radius:3px;
 }
-
 .photo-card p {
   font-size:14px;
   margin:10px 0 0;
   color:#96506b;
 }
-
 .photo-card:last-child {
-  grid-column:1 / -1;
+  grid-column:1/-1;
   max-width:75%;
   justify-self:center;
 }
-
 .letter {
   background:#fffaf6;
   border:1px solid #f1c9d5;
@@ -215,19 +215,16 @@ input {
   text-align:left;
   box-shadow:0 10px 30px #9b52651a;
 }
-
 .letter p {
   font-size:16px;
   line-height:1.9;
   color:#714457;
 }
-
 .signature {
   text-align:right;
-  color:#b84d73 !important;
+  color:#b84d73!important;
   font-style:italic;
 }
-
 .music-card {
   background:#ffffffaa;
   border:1px solid #f3c5d4;
@@ -236,22 +233,15 @@ input {
   max-width:420px;
   margin:25px auto;
 }
-
 .music-icon {
   font-size:38px;
   animation:heartbeat 2s infinite;
 }
-
 .cake {
   font-size:85px;
   margin:15px;
   animation:float 3s ease-in-out infinite;
 }
-
-@keyframes float {
-  50% { transform:translateY(-10px); }
-}
-
 #final {
   display:none;
   min-height:100vh;
@@ -262,29 +252,24 @@ input {
   justify-content:center;
   flex-direction:column;
 }
-
 #final h1 {
   font-size:clamp(36px,9vw,58px);
   color:#fff4df;
 }
-
 #final p {
   max-width:500px;
   font-size:18px;
   line-height:1.9;
 }
-
 .final-heart {
   font-size:65px;
   animation:heartbeat 1.5s infinite;
 }
-
 footer {
   padding:25px 15px;
   color:#98516b;
   font-size:13px;
 }
-
 .floating {
   position:fixed;
   bottom:-35px;
@@ -293,84 +278,138 @@ footer {
   animation:rise 7s linear forwards;
   opacity:.85;
 }
-
 @keyframes rise {
   to {
     transform:translateY(-110vh) rotate(35deg);
     opacity:0;
   }
 }
-
 @media(max-width:420px) {
-  .photo-card img { height:150px; }
-  .letter { padding:20px 16px; }
+  .photo-card img {height:150px}
+  .letter {padding:20px 16px}
 }
 </style>
 </head>
 
 <body>
 
-<!-- PASSWORD LOCK SCREEN -->
+<!-- PASSWORD SCREEN -->
 <section id="lockScreen">
   <div class="lock-card">
-
     <div class="eyebrow">A secret birthday surprise</div>
-
     <div class="lock-icon">🔐</div>
-
     <h1>Hey Nikhila! 💗</h1>
-
     <p class="lock-subtitle">
       Someone special has created a little world
       filled with memories, love and surprises just for you.
     </p>
-
-    <p style="font-size:35px;">🌹✨💌</p>
-
-    <p style="color:#a83f68;">
+    <p style="font-size:35px">🌹✨💌</p>
+    <p style="color:#a83f68">
       Enter your secret password to unlock your gift
     </p>
-
-    <input
-      type="password"
-      id="passwordInput"
+    <input type="password" id="passwordInput"
       placeholder="Enter your secret password"
       autocomplete="off"
-      onkeydown="if(event.key==='Enter') unlockSurprise()"
-    >
-
-    <button onclick="unlockSurprise()" style="width:100%;">
+      onkeydown="if(event.key==='Enter') unlockSurprise()">
+    <button onclick="unlockSurprise()" style="width:100%">
       Unlock My Birthday Surprise 💝
     </button>
-
     <p id="errorMessage"></p>
-
-    <p style="font-size:14px;color:#a34c6d;">
+    <p style="font-size:14px;color:#a34c6d">
       A special gift made with love by<br>
       <strong>Ramesh ❤️</strong>
     </p>
+  </div>
+</section>
+
+<!-- NEW: PERSONAL LETTER AFTER PASSWORD -->
+<section id="letterGate">
+  <div class="envelope-area">
+    <div class="eyebrow">A message before your surprise</div>
+
+    <h1 style="color:#a83f68;font-size:30px">
+      Just for You, Nikhila 💗
+    </h1>
+
+    <p style="color:#794357;line-height:1.8">
+      Before you enter this little world,
+      there's something I want you to read.
+    </p>
+
+    <div class="envelope" onclick="openLetter()" id="envelope">
+      💌
+    </div>
+
+    <h2 style="color:#a83f68" id="envelopeText">
+      A Letter Is Waiting...
+    </h2>
+
+    <p style="font-size:13px;color:#a34c6d">
+      Tap the envelope to open it ✨
+    </p>
+
+    <div id="letterContent">
+      <p><strong>Dear Nikhila, ❤️</strong></p>
+
+      <p>
+        Some people enter our lives and quietly make
+        everything a little more beautiful.
+        You are one of those people.
+      </p>
+
+      <p>
+        I don't know if words can ever explain how
+        precious your friendship is to me.
+        But I hope this little surprise brings
+        a genuine smile to your face.
+      </p>
+
+      <p>
+        Behind every picture, every little surprise
+        and every word on this website is one simple
+        thought: you deserve to feel special today.
+      </p>
+
+      <p>
+        May your smile never fade, your dreams
+        find their wings and your heart always
+        find countless reasons to be happy.
+      </p>
+
+      <p>
+        So take your time, enjoy every little
+        surprise and remember that this entire
+        little world was created especially for you.
+      </p>
+
+      <p class="sign">
+        Always wishing the best for you,<br>
+        Ramesh ❤️
+      </p>
+    </div>
+
+    <button id="enterButton" onclick="enterBirthday()"
+      style="display:none;width:100%">
+      Now, Enter Your Birthday World 🌷
+    </button>
 
   </div>
 </section>
 
-<!-- OPENING SURPRISE -->
+<!-- OPENING INTRO -->
 <section id="intro">
   <div class="eyebrow">A little surprise made with love</div>
   <div class="heart">💗</div>
   <h1>For Nikhila</h1>
-
   <p class="subtitle">
     Some people make life beautiful just by being in it.
     Today, this little world is all yours.
   </p>
-
-  <p style="font-size:25px;color:#c18a43;">✧ ✦ ✧</p>
-
+  <p style="font-size:25px;color:#c18a43">✧ ✦ ✧</p>
   <button onclick="openSurprise()">
     Open Your Surprise 💌
   </button>
-
-  <p style="font-size:14px;margin-top:25px;">
+  <p style="font-size:14px;margin-top:25px">
     A little world created just for you<br>
     <strong>With love, Ramesh ❤️</strong>
   </p>
@@ -383,7 +422,6 @@ footer {
   <div class="eyebrow">Today is all about you</div>
   <h2>Happy Birthday, Nikhila! 🎂</h2>
   <div class="small-line"></div>
-
   <p class="intro-text">
     If I could wrap happiness in a gift box,
     I would send you a lifetime of it.
@@ -398,32 +436,26 @@ footer {
   <div class="small-line"></div>
 
   <div class="gallery">
-
     <div class="photo-card">
       <img src="photo1.jpg" alt="Memory one">
       <p>A moment to remember 💕</p>
     </div>
-
     <div class="photo-card">
       <img src="photo2.jpg" alt="Memory two">
       <p>Smiles that stay forever 🌸</p>
     </div>
-
     <div class="photo-card">
       <img src="photo3.jpg" alt="Memory three">
       <p>Beautiful little memories ✨</p>
     </div>
-
     <div class="photo-card">
       <img src="photo4.jpg" alt="Memory four">
       <p>My favourite kind of moments 🫶</p>
     </div>
-
     <div class="photo-card">
       <img src="photo5.jpg" alt="Memory five">
       <p>And many more memories to come 💗</p>
     </div>
-
   </div>
 </section>
 
@@ -432,61 +464,49 @@ footer {
   <div class="eyebrow">A song for your special day</div>
   <h2>A Little Melody 🎶</h2>
   <div class="small-line"></div>
-
   <div class="music-card">
     <div class="music-icon">🎵</div>
     <p>Let this little melody make your day sweeter.</p>
-
     <button onclick="toggleMusic()" id="musicButton">
       ▶ Play Your Birthday Song
     </button>
-
     <audio id="song" src="kannada-song.mp3" loop></audio>
-
-    <p style="font-size:12px;">
+    <p style="font-size:12px">
       A little Kannada musical surprise, chosen with love 💕
     </p>
   </div>
 </section>
 
-<!-- EMOTIONAL LETTER -->
+<!-- BIRTHDAY LETTER -->
 <section class="section">
   <div class="eyebrow">A letter from the heart</div>
   <h2>Something I Want You to Know 💌</h2>
   <div class="small-line"></div>
-
   <div class="letter">
-
     <p><strong>Happy Birthday to my favourite person! ❤️🎂</strong></p>
-
     <p>
       Life feels a little more beautiful with a friend like you in it.
       You're not just my bestie; you're one of those rare souls who make
       ordinary moments unforgettable. Thank you for all the smiles,
       silly memories, endless conversations and beautiful moments.
     </p>
-
     <p>
       May your life be filled with endless happiness, unexpected blessings,
       success and everything your heart silently wishes for.
       Never stop smiling, never stop shining, and always stay the
       wonderful person you are.
     </p>
-
     <p>
       No matter where life takes us, you'll always have a special place
       in my heart. 🫂❤️
     </p>
-
     <p>
       <strong>Happy Birthday, Bestie! Love you loads! 🥳✨</strong>
     </p>
-
     <p class="signature">
       With lots of love,<br>
       Ramesh ❤️
     </p>
-
   </div>
 </section>
 
@@ -495,37 +515,29 @@ footer {
   <div class="eyebrow">One more little wish</div>
   <h2>Make a Birthday Wish 🕯️</h2>
   <div class="small-line"></div>
-
   <div class="cake">🎂</div>
-
   <p class="intro-text">
     Close your eyes, make your sweetest wish
     and imagine blowing out these candles.
   </p>
-
   <br>
-
   <button onclick="blowCandles()">
     Blow the Candles! ✨
   </button>
-
   <p id="wishMessage"></p>
 </section>
 
-<!-- LAST SURPRISE -->
+<!-- FINAL SURPRISE BUTTON -->
 <section class="section">
   <div class="eyebrow">Before you go...</div>
   <h2>There's One Last Surprise 💝</h2>
   <div class="small-line"></div>
-
   <p class="intro-text">
     Some friendships are not measured by time or distance.
     They are felt in the heart, remembered in little moments
     and treasured for a lifetime.
   </p>
-
   <br>
-
   <button onclick="showFinal()">
     Open Your Final Surprise 💗
   </button>
@@ -541,50 +553,37 @@ footer {
 
 <!-- FINAL REVEAL -->
 <section id="final">
-
   <div class="final-heart">❤️</div>
-
-  <div class="eyebrow" style="color:#ffe3eb;">
-    A little promise
-  </div>
-
+  <div class="eyebrow" style="color:#ffe3eb">A little promise</div>
   <h1>Keep Shining, Nikhila!</h1>
-
   <p>
     No matter how many birthdays pass, how many miles separate us,
     or how life changes its chapters, I hope you always remember
     how special you are.
   </p>
-
   <p>
     Thank you for being a beautiful part of my story.
     Here's to more laughter, silly conversations, unforgettable
     memories and a friendship that only grows more beautiful.
   </p>
-
-  <h2 style="color:#fff0d7;">
+  <h2 style="color:#fff0d7">
     You deserve the whole universe. 🌙✨
   </h2>
-
   <div class="final-heart">🫂💗</div>
-
-  <h2 style="color:white;">
+  <h2 style="color:white">
     Happy Birthday, my dearest bestie! 🥳
   </h2>
-
   <p>
     Forever your friend,<br>
-    <strong style="font-size:26px;">Ramesh ❤️</strong>
+    <strong style="font-size:26px">Ramesh ❤️</strong>
   </p>
-
   <p>
     With love, from Ramesh — your favourite surprise maker! 🎁
   </p>
-
-  <button onclick="backToMemories()" style="background:#fff;color:#a83f68;">
+  <button onclick="backToMemories()"
+    style="background:#fff;color:#a83f68">
     Relive the Memories ↺
   </button>
-
 </section>
 
 <script>
@@ -595,16 +594,39 @@ function unlockSurprise() {
 
   if (entered === correctPassword) {
     document.getElementById("lockScreen").style.display = "none";
-    document.getElementById("intro").style.display = "flex";
+    document.getElementById("letterGate").style.display = "flex";
     window.scrollTo(0,0);
     createHearts();
   } else {
     document.getElementById("errorMessage").innerText =
       "Oops! That's not the secret password. Try again, Nikhila! 💗";
-
     document.getElementById("passwordInput").value = "";
     document.getElementById("passwordInput").focus();
   }
+}
+
+/* NEW ENVELOPE ANIMATION */
+function openLetter() {
+  const letter = document.getElementById("letterContent");
+  const button = document.getElementById("enterButton");
+
+  if (letter.style.display === "block") return;
+
+  document.getElementById("envelope").innerHTML = "💖";
+  document.getElementById("envelopeText").innerText =
+    "A Message From Ramesh ❤️";
+
+  letter.style.display = "block";
+  button.style.display = "block";
+
+  createHearts();
+}
+
+function enterBirthday() {
+  document.getElementById("letterGate").style.display = "none";
+  document.getElementById("intro").style.display = "flex";
+  window.scrollTo(0,0);
+  createHearts();
 }
 
 const main = document.getElementById("main");
@@ -635,7 +657,6 @@ function toggleMusic() {
 function blowCandles() {
   document.getElementById("wishMessage").innerHTML =
     "🌟 Wish made! May every beautiful dream of yours come true. 💗";
-
   createHearts();
   launchConfetti();
 }
@@ -660,7 +681,8 @@ function createHearts() {
   for (let i=0; i<16; i++) {
     const el = document.createElement("div");
     el.className = "floating";
-    el.innerText = symbols[Math.floor(Math.random()*symbols.length)];
+    el.innerText =
+      symbols[Math.floor(Math.random()*symbols.length)];
     el.style.left = Math.random()*100 + "vw";
     el.style.animationDelay = Math.random()*3 + "s";
     el.style.fontSize = (16+Math.random()*18) + "px";
@@ -676,7 +698,8 @@ function launchConfetti() {
   for (let i=0; i<35; i++) {
     const el = document.createElement("div");
     el.className = "floating";
-    el.innerText = symbols[Math.floor(Math.random()*symbols.length)];
+    el.innerText =
+      symbols[Math.floor(Math.random()*symbols.length)];
     el.style.left = Math.random()*100 + "vw";
     el.style.animationDuration = (4+Math.random()*4) + "s";
     el.style.fontSize = "22px";
@@ -687,6 +710,5 @@ function launchConfetti() {
 }
 
 </script>
-
 </body>
 </html>
