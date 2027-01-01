@@ -96,9 +96,7 @@ input {
   align-items:center;
   padding:25px;
 }
-.glow {
-  text-shadow:0 0 18px #f4a7c5;
-}
+.glow {text-shadow:0 0 18px #f4a7c5}
 .photo-special {
   width:100%;
   max-width:520px;
@@ -124,10 +122,14 @@ footer {padding:35px 10px;color:#9c5875}
     <h1>A Little Surprise!</h1>
     <p>Someone special has a little birthday surprise waiting for her.</p>
     <p>Only the birthday girl can open this magical gift. ✨</p>
-    <input id="password" type="password" placeholder="Enter your secret password">
+    <input id="password" type="password"
+      placeholder="Enter your secret password"
+      autocomplete="off">
     <br><br>
     <button onclick="unlock()">Unlock My Surprise 💗</button>
-    <p id="error" style="color:#c44;display:none">Not quite! Try again, birthday girl. 💕</p>
+    <p id="error" style="color:#c44;display:none">
+      Not quite! Try again, birthday girl. 💕
+    </p>
   </div>
 </div>
 
@@ -142,28 +144,27 @@ footer {padding:35px 10px;color:#9c5875}
   <button onclick="show('letter')">Open Your Letter 💌</button>
 </section>
 
+<!-- BIRTHDAY LETTER -->
 <section id="letter" class="hidden">
   <div class="card">
     <h2>To My Favourite Person ❤️</h2>
+    <p>Happy Birthday to my favourite person! ❤️🎂</p>
     <p>
-    Happy Birthday to my favourite person! ❤️🎂
+      Life feels a little more beautiful with a friend like you in it.
+      You're not just my bestie; you're one of those rare souls who make
+      ordinary moments unforgettable.
     </p>
     <p>
-    Life feels a little more beautiful with a friend like you in it.
-    You're not just my bestie; you're one of those rare souls who make
-    ordinary moments unforgettable.
+      Thank you for all the smiles, silly memories, endless conversations
+      and little moments that became precious memories.
     </p>
     <p>
-    Thank you for all the smiles, silly memories, endless conversations
-    and little moments that became precious memories.
+      May your life be filled with endless happiness, beautiful surprises
+      and everything your heart wishes for.
     </p>
     <p>
-    May your life be filled with endless happiness, beautiful surprises
-    and everything your heart wishes for.
-    </p>
-    <p>
-    Never stop smiling, never stop shining. You will always have a
-    special place in my heart.
+      Never stop smiling, never stop shining. You will always have a
+      special place in my heart.
     </p>
     <h2>Happy Birthday, Bestie! 🥳✨</h2>
     <p>With lots of affection,<br><b>Ramesh ❤️</b></p>
@@ -171,6 +172,7 @@ footer {padding:35px 10px;color:#9c5875}
   </div>
 </section>
 
+<!-- SIX PHOTOS -->
 <section id="gallery" class="hidden">
   <h2>Our Little Collection of Memories 🌸</h2>
   <p>Every picture has a story. Every memory has a smile.</p>
@@ -185,6 +187,7 @@ footer {padding:35px 10px;color:#9c5875}
   <button onclick="show('quiz')">A Little Game 🎀</button>
 </section>
 
+<!-- LITTLE GAME -->
 <section id="quiz" class="hidden">
   <div class="card">
     <h2>A Tiny Birthday Game 🎮</h2>
@@ -197,6 +200,7 @@ footer {padding:35px 10px;color:#9c5875}
   </div>
 </section>
 
+<!-- GIFT -->
 <section id="gift" class="hidden">
   <div class="card">
     <div style="font-size:65px">🎁</div>
@@ -210,6 +214,7 @@ footer {padding:35px 10px;color:#9c5875}
   </div>
 </section>
 
+<!-- CAKE -->
 <section id="cake" class="hidden">
   <div class="card">
     <h2>Your Birthday Cake! 🎂</h2>
@@ -220,7 +225,7 @@ footer {padding:35px 10px;color:#9c5875}
   </div>
 </section>
 
-<!-- SPECIAL PHOTO 7 MEMORY -->
+<!-- SPECIAL PHOTO 7 -->
 <section id="special" class="hidden">
   <div class="card">
     <div style="font-size:45px">💗🌙✨</div>
@@ -231,8 +236,8 @@ footer {padding:35px 10px;color:#9c5875}
     </p>
 
     <img src="photo7.jpg"
-         class="photo-special"
-         alt="A special memory of Ramesh and Nikhila">
+      class="photo-special"
+      alt="A special memory of Ramesh and Nikhila">
 
     <h2>Some moments become memories. Some memories become treasures. ❤️</h2>
 
@@ -251,6 +256,7 @@ footer {padding:35px 10px;color:#9c5875}
   </div>
 </section>
 
+<!-- FINAL MESSAGE -->
 <section id="final" class="hidden">
   <div class="card">
     <div style="font-size:65px">🌹💗</div>
@@ -276,27 +282,33 @@ footer {padding:35px 10px;color:#9c5875}
 </div>
 
 <script>
-/*
-  Replace this placeholder with the same secret password
-  you used in your previous website.
-*/
-const SECRET = "CHANGE_THIS_PASSWORD";
+
+// CORRECT PASSWORD
+const SECRET = "Nikhila iloveyou";
 
 function unlock() {
-  const entered = document.getElementById("password").value;
+  const entered = document.getElementById("password").value.trim();
+
   if (entered === SECRET) {
     document.getElementById("lock").classList.add("hidden");
     document.getElementById("main").classList.remove("hidden");
+    document.getElementById("error").style.display = "none";
     startHearts();
   } else {
     document.getElementById("error").style.display = "block";
   }
 }
 
+// Allow Enter key to unlock
+document.getElementById("password").addEventListener("keydown", function(e) {
+  if (e.key === "Enter") unlock();
+});
+
 function show(id) {
   document.querySelectorAll("#main section").forEach(section => {
     section.classList.add("hidden");
   });
+
   document.getElementById(id).classList.remove("hidden");
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -323,7 +335,9 @@ function startHearts() {
   setInterval(() => {
     const heart = document.createElement("div");
     heart.className = "heart";
-    heart.innerHTML = ["💗","💕","🌸","✨"][Math.floor(Math.random()*4)];
+    heart.innerHTML = ["💗","💕","🌸","✨"][
+      Math.floor(Math.random()*4)
+    ];
     heart.style.left = Math.random()*100 + "vw";
     heart.style.fontSize = (15+Math.random()*20) + "px";
     heart.style.animationDuration = (5+Math.random()*5) + "s";
@@ -331,7 +345,7 @@ function startHearts() {
     setTimeout(() => heart.remove(),10000);
   },900);
 }
-</script>
 
+</script>
 </body>
 </html>
