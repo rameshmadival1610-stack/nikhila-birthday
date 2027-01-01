@@ -3,461 +3,611 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#fff0f5">
-<title>For Nikhila 💗 | A Little Birthday Surprise</title>
+<title>For Nikhila 💗 | A World Made Just for You</title>
 
 <style>
 :root{
-  --pink:#f7a8c4;
-  --rose:#e879a5;
-  --deep:#b84e79;
-  --ink:#563b4a;
-  --cream:#fff8f4;
-  --white:#fff;
+--pink:#f7a8c4;
+--rose:#e879a5;
+--deep:#b84e79;
+--ink:#563b4a;
+--cream:#fff8f4;
 }
 *{box-sizing:border-box}
 body{
-  margin:0;
-  font-family:Georgia,serif;
-  color:var(--ink);
-  background:linear-gradient(135deg,#fff0f5,#fff8f0,#ffe4ed);
-  text-align:center;
-  min-height:100vh;
+margin:0;
+font-family:Georgia,serif;
+color:var(--ink);
+text-align:center;
+background:linear-gradient(135deg,#fff0f5,#fff8f0,#ffe0eb);
+min-height:100vh;
+overflow-x:hidden;
 }
+h1,h2,h3{color:var(--deep)}
+p{line-height:1.85}
 button{
-  border:0;
-  padding:13px 22px;
-  border-radius:30px;
-  background:linear-gradient(135deg,#e879a5,#c94f82);
-  color:white;
-  font-size:15px;
-  cursor:pointer;
-  margin:8px;
-  box-shadow:0 5px 15px #d77b9b55;
+border:0;
+padding:13px 22px;
+border-radius:30px;
+background:linear-gradient(135deg,#e879a5,#b84e79);
+color:white;
+font-size:15px;
+cursor:pointer;
+margin:8px;
+box-shadow:0 5px 15px #d77b9b44;
+transition:.25s;
 }
-button:hover{transform:translateY(-2px)}
+button:hover{transform:translateY(-3px)}
 input{
-  padding:13px;
-  border:1px solid #e9a8c0;
-  border-radius:25px;
-  width:80%;
-  max-width:280px;
-  text-align:center;
-  font-size:16px;
-  outline:none;
+padding:13px;
+border:1px solid #e9a8c0;
+border-radius:25px;
+width:85%;
+max-width:280px;
+text-align:center;
+font-size:16px;
 }
-h1,h2,h3{color:#b84e79}
-p{line-height:1.8}
 .page{
-  display:none;
-  padding:35px 17px 55px;
-  min-height:100vh;
-  animation:fade .8s ease;
+display:none;
+padding:35px 16px 60px;
+min-height:100vh;
+animation:fade .7s ease;
 }
 .page.active{display:block}
 .card{
-  background:#ffffffd9;
-  max-width:720px;
-  margin:20px auto;
-  padding:25px 20px;
-  border-radius:25px;
-  box-shadow:0 10px 35px #c86c8b20;
-  border:1px solid #ffffff;
+background:#ffffffdf;
+max-width:720px;
+margin:20px auto;
+padding:25px 20px;
+border-radius:25px;
+box-shadow:0 10px 35px #c86c8b20;
+border:1px solid white;
 }
 .small{font-size:13px;color:#9a7181}
 .heart{
-  color:#e879a5;
-  font-size:25px;
-  animation:beat 1.2s infinite;
+color:var(--rose);
+font-size:32px;
+animation:beat 1.2s infinite;
 }
 @keyframes fade{
-  from{opacity:0;transform:translateY(12px)}
-  to{opacity:1;transform:translateY(0)}
+from{opacity:0;transform:translateY(15px)}
+to{opacity:1;transform:translateY(0)}
 }
-@keyframes beat{
-  50%{transform:scale(1.3)}
-}
+@keyframes beat{50%{transform:scale(1.3)}}
 @keyframes float{
-  0%{transform:translateY(100vh) rotate(0);opacity:0}
-  20%{opacity:.8}
-  100%{transform:translateY(-15vh) rotate(360deg);opacity:0}
+0%{transform:translateY(100vh) rotate(0);opacity:0}
+20%{opacity:.8}
+100%{transform:translateY(-15vh) rotate(360deg);opacity:0}
 }
 .floating{
-  position:fixed;
-  bottom:-30px;
-  pointer-events:none;
-  z-index:10;
-  animation:float 8s linear infinite;
+position:fixed;
+bottom:-30px;
+pointer-events:none;
+z-index:20;
+animation:float 9s linear forwards;
 }
 .gallery{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:12px;
-  max-width:650px;
-  margin:20px auto;
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:12px;
+max-width:650px;
+margin:20px auto;
 }
 .gallery img{
-  width:100%;
-  height:210px;
-  object-fit:cover;
-  border-radius:17px;
-  border:4px solid white;
-  box-shadow:0 5px 15px #b84e7930;
+width:100%;
+height:210px;
+object-fit:cover;
+border-radius:18px;
+border:4px solid white;
+box-shadow:0 5px 15px #b84e7930;
 }
 .envelope{
-  font-size:75px;
-  cursor:pointer;
-  animation:beat 1.5s infinite;
+font-size:75px;
+cursor:pointer;
+animation:beat 1.5s infinite;
 }
 .choice{
-  display:block;
-  width:90%;
-  max-width:350px;
-  margin:10px auto;
-  background:#fff0f5;
-  color:#a94470;
-  border:1px solid #f2b8cd;
+display:block;
+width:90%;
+max-width:350px;
+margin:10px auto;
+background:#fff0f5;
+color:#a94470;
+border:1px solid #f2b8cd;
 }
 .choice:hover{background:#fbd7e5}
 .result{
-  font-size:18px;
-  color:#b84e79;
-  font-weight:bold;
-  margin:15px;
+font-size:18px;
+color:var(--deep);
+font-weight:bold;
+margin:15px;
 }
+.hidden{display:none}
 .memory-placeholder{
-  padding:30px 15px;
-  border:2px dashed #e7a0ba;
-  border-radius:20px;
-  background:#fff7fa;
-  margin:20px auto;
-  max-width:500px;
+padding:25px 15px;
+border:2px dashed #e7a0ba;
+border-radius:20px;
+background:#fff7fa;
+margin:20px auto;
+max-width:500px;
 }
-.memory-placeholder .big{font-size:55px}
-.cake{font-size:90px;margin:10px}
+.memory-placeholder img{
+width:100%;
+max-width:400px;
+border-radius:18px;
+border:4px solid white;
+}
+.big{font-size:60px}
+.game-heart{
+font-size:43px;
+background:#fff0f5;
+color:#b84e79;
+border:1px solid #f2b8cd;
+width:75px;
+height:75px;
+border-radius:18px;
+margin:6px;
+}
+.game-grid{
+display:grid;
+grid-template-columns:repeat(3,80px);
+justify-content:center;
+gap:9px;
+margin:20px auto;
+}
+.game-grid button{
+width:80px;
+height:80px;
+margin:0;
+padding:0;
+font-size:32px;
+border-radius:15px;
+}
+.treasure{
+font-size:48px;
+cursor:pointer;
+margin:12px;
+display:inline-block;
+transition:.3s;
+}
+.treasure:hover{transform:scale(1.2)}
+.cake{font-size:95px;margin:15px}
 #flame{font-size:32px;display:block}
-footer{font-size:13px;color:#9a7181;margin-top:35px}
+footer{font-size:13px;color:#9a7181;margin:30px}
+.progress{
+height:9px;
+background:#f5d3e0;
+border-radius:20px;
+overflow:hidden;
+max-width:300px;
+margin:15px auto;
+}
+#progressBar{
+height:100%;
+width:0;
+background:#d45d8c;
+transition:.4s;
+}
 </style>
 </head>
 
 <body>
 
-<!-- Floating hearts -->
 <div id="floatingHearts"></div>
 
-<!-- PASSWORD SCREEN -->
+<!-- PASSWORD -->
 <section id="lock" class="page active">
-  <div style="padding-top:12vh">
-    <div class="heart">♡</div>
-    <h1>A Little Surprise for You</h1>
-    <p>Some surprises are made for one very special person.</p>
-    <div class="card">
-      <div style="font-size:55px">🔐</div>
-      <h2>Birthday Surprise Locked!</h2>
-      <p>Only the birthday girl can open this little world. 💗</p>
-      <input id="password" type="password" placeholder="Enter your secret password">
-      <br>
-      <button onclick="unlock()">Unlock My Surprise 💌</button>
-      <p id="lockMessage" class="small"></p>
-    </div>
-  </div>
+<div style="padding-top:10vh">
+<div class="heart">♡</div>
+<h1>A Little World for You</h1>
+<p>Some surprises are meant for just one special person.</p>
+<div class="card">
+<div class="big">🔐</div>
+<h2>Your Birthday Surprise Awaits!</h2>
+<p>Ready to discover a little world made just for you?</p>
+<input id="password" type="password" placeholder="Enter your secret password">
+<br>
+<button onclick="unlock()">Unlock My Surprise 💌</button>
+<p id="lockMessage" class="small"></p>
+</div>
+</div>
 </section>
 
 <!-- INTRO -->
 <section id="intro" class="page">
-  <div style="padding-top:10vh">
-    <div style="font-size:65px">🎀</div>
-    <h1>Hey, Nikhila! 💗</h1>
-    <p>Today isn't just another day...</p>
-    <p>It's a celebration of someone who makes ordinary moments beautiful.</p>
-    <div class="card">
-      <h2>A little world made just for you</h2>
-      <p>Take a deep breath, smile, and get ready for a few surprises.</p>
-      <button onclick="showPage('letter')">Let's Begin ✨</button>
-    </div>
-  </div>
+<div style="padding-top:7vh">
+<div class="big">🎀🌷</div>
+<h1>Hey, Nikhila! 💗</h1>
+<p>Welcome to your very own little world.</p>
+<div class="card">
+<h2>Today, you're the main character! ✨</h2>
+<p>No ordinary birthday wishes today.</p>
+<p>There are little games, hidden surprises, beautiful memories and a special message waiting for you.</p>
+<p>Ready, birthday girl?</p>
+<button onclick="showPage('letter')">Open Your First Surprise 💌</button>
+</div>
+</div>
 </section>
 
 <!-- LETTER -->
 <section id="letter" class="page">
-  <h1>A Letter From My Heart 💌</h1>
-  <div class="card">
-    <div class="envelope" onclick="openLetter()">💌</div>
-    <p id="letterHint">Tap the envelope to open your letter.</p>
-    <div id="letterText" style="display:none">
-      <h2>To my favourite person, Nikhila ❤️</h2>
-      <p>
-        Happy Birthday to my favourite person! ❤️🎂
-        Life feels a little more beautiful with a friend like you in it.
-        You're not just my bestie; you're one of those rare souls who make
-        ordinary moments unforgettable.
-      </p>
-      <p>
-        Thank you for all the smiles, silly memories, endless conversations
-        and beautiful moments. May your life be filled with endless happiness,
-        unexpected blessings, success and everything your heart silently
-        wishes for.
-      </p>
-      <p>
-        Never stop smiling, never stop shining, and always stay the wonderful
-        person you are. No matter where life takes us, you'll always have a
-        special place in my heart. 🫂❤️
-      </p>
-      <h2>Happy Birthday, Bestie! 🥳✨</h2>
-      <p>Love you loads!</p>
-      <p><b>— Ramesh</b></p>
-    </div>
-  </div>
-  <button onclick="showPage('game')">Next Surprise 💗</button>
+<h1>A Letter From My Heart 💌</h1>
+<div class="card">
+<div class="envelope" onclick="openLetter()">💌</div>
+<p id="letterHint">Tap the envelope to open your letter.</p>
+<div id="letterText" class="hidden">
+<h2>To my favourite person, Nikhila ❤️</h2>
+<p>
+Happy Birthday to my favourite person! ❤️🎂
+Life feels a little more beautiful with a friend like you in it.
+You're not just my bestie; you're one of those rare souls who make
+ordinary moments unforgettable.
+</p>
+<p>
+Thank you for all the smiles, silly memories, endless conversations
+and beautiful moments. May your life be filled with endless happiness,
+unexpected blessings, success and everything your heart silently wishes for.
+</p>
+<p>
+Never stop smiling, never stop shining, and always stay the wonderful
+person you are. No matter where life takes us, you'll always have a
+special place in my heart. 🫂❤️
+</p>
+<h2>Happy Birthday, Bestie! 🥳✨</h2>
+<p>Love you loads!</p>
+<p><b>— Ramesh</b></p>
+</div>
+</div>
+<button onclick="showPage('heartgame')">Discover the Heart Game 💗</button>
 </section>
 
 <!-- HEART GAME -->
-<section id="game" class="page">
-  <h1>A Tiny Heart Game 💕</h1>
-  <div class="card">
-    <p>Choose one heart. One of them has a little message for you!</p>
-    <div style="font-size:45px">
-      <button onclick="heartChoice(1)">💗</button>
-      <button onclick="heartChoice(2)">💖</button>
-      <button onclick="heartChoice(3)">💓</button>
-    </div>
-    <div id="heartResult" class="result"></div>
-    <p class="small">Every heart has a little happiness inside.</p>
-  </div>
-  <button onclick="showPage('quiz')">Play the Birthday Quiz 🎀</button>
+<section id="heartgame" class="page">
+<h1>Choose Your Little Heart 💕</h1>
+<div class="card">
+<p>Three hearts. Three little messages. Pick your favourite!</p>
+<button class="game-heart" onclick="heartChoice(0)">💗</button>
+<button class="game-heart" onclick="heartChoice(1)">💖</button>
+<button class="game-heart" onclick="heartChoice(2)">💓</button>
+<div id="heartResult" class="result"></div>
+</div>
+<button onclick="showPage('treasure')">Find the Hidden Treasure 🎁</button>
+</section>
+
+<!-- TREASURE HUNT -->
+<section id="treasure" class="page">
+<h1>The Little Treasure Hunt 🗝️</h1>
+<div class="card">
+<p>One of these little boxes holds a secret message.</p>
+<p>Choose carefully, birthday girl!</p>
+<div>
+<span class="treasure" onclick="findTreasure(0)">🎁</span>
+<span class="treasure" onclick="findTreasure(1)">🎀</span>
+<span class="treasure" onclick="findTreasure(2)">🌷</span>
+<span class="treasure" onclick="findTreasure(3)">💝</span>
+</div>
+<div id="treasureResult" class="result"></div>
+<p class="small">Keep exploring. Every little surprise has a reason.</p>
+</div>
+<button onclick="showPage('quiz')">Next: Birthday Quiz 🎀</button>
 </section>
 
 <!-- QUIZ -->
 <section id="quiz" class="page">
-  <h1>How Well Do You Know This Surprise? 🎁</h1>
-  <div class="card">
-    <h3>Question 1</h3>
-    <p>Who is this entire surprise made for?</p>
-    <button class="choice" onclick="answer(1,'wrong')">Someone random</button>
-    <button class="choice" onclick="answer(1,'right')">Nikhila 💗</button>
-    <button class="choice" onclick="answer(1,'wrong')">A secret celebrity</button>
-    <div id="q1" class="result"></div>
+<h1>How Well Do You Know This Surprise? 🎀</h1>
+<div class="card">
+<h3>Question 1</h3>
+<p>Who is this entire surprise made for?</p>
+<button class="choice" onclick="answer(1,false)">Someone random</button>
+<button class="choice" onclick="answer(1,true)">Nikhila 💗</button>
+<button class="choice" onclick="answer(1,false)">A secret celebrity</button>
+<div id="q1" class="result"></div>
 
-    <hr style="border:0;border-top:1px solid #f3c4d4;margin:25px">
+<hr style="border:0;border-top:1px solid #f3c4d4;margin:25px">
 
-    <h3>Question 2</h3>
-    <p>What makes memories truly special?</p>
-    <button class="choice" onclick="answer(2,'wrong')">Expensive gifts</button>
-    <button class="choice" onclick="answer(2,'right')">The people we share them with ❤️</button>
-    <button class="choice" onclick="answer(2,'wrong')">Perfect photographs</button>
-    <div id="q2" class="result"></div>
+<h3>Question 2</h3>
+<p>What makes memories truly special?</p>
+<button class="choice" onclick="answer(2,false)">Expensive gifts</button>
+<button class="choice" onclick="answer(2,true)">The people we share them with ❤️</button>
+<button class="choice" onclick="answer(2,false)">Perfect photographs</button>
+<div id="q2" class="result"></div>
 
-    <hr style="border:0;border-top:1px solid #f3c4d4;margin:25px">
+<hr style="border:0;border-top:1px solid #f3c4d4;margin:25px">
 
-    <h3>Question 3</h3>
-    <p>What should you never stop doing?</p>
-    <button class="choice" onclick="answer(3,'right')">Smiling and shining ✨</button>
-    <button class="choice" onclick="answer(3,'wrong')">Worrying about everything</button>
-    <button class="choice" onclick="answer(3,'wrong')">Forgetting happy moments</button>
-    <div id="q3" class="result"></div>
-  </div>
-  <button onclick="showPage('special')">Discover Your Special Message 💝</button>
+<h3>Question 3</h3>
+<p>What should you never stop doing?</p>
+<button class="choice" onclick="answer(3,true)">Smiling and shining ✨</button>
+<button class="choice" onclick="answer(3,false)">Worrying about everything</button>
+<button class="choice" onclick="answer(3,false)">Forgetting happy moments</button>
+<div id="q3" class="result"></div>
+
+<p id="score" class="result"></p>
+</div>
+<button onclick="showPage('matching')">Play the Memory Game 🎮</button>
+</section>
+
+<!-- MEMORY MATCHING GAME -->
+<section id="matching" class="page">
+<h1>Find the Matching Hearts 💞</h1>
+<div class="card">
+<p>Match all three pairs to unlock another surprise!</p>
+<div class="progress"><div id="progressBar"></div></div>
+<div id="matchGrid" class="game-grid"></div>
+<div id="matchResult" class="result"></div>
+<button onclick="resetMatch()">Play Again 🔄</button>
+</div>
+<button onclick="showPage('special')">Continue to Your Gift 🎁</button>
 </section>
 
 <!-- SPECIAL MESSAGE -->
 <section id="special" class="page">
-  <h1>Do You Know How Special You Are? 🌷</h1>
-  <div class="card">
-    <div style="font-size:65px">🎁</div>
-    <p>There are people who make life brighter without even trying.</p>
-    <p>And then there is you, Nikhila.</p>
-    <button onclick="revealSpecial()">Open Your Little Gift 💗</button>
-    <div id="specialMessage" style="display:none">
-      <h2>You are one of a kind! ❤️</h2>
-      <p>
-        If I could gift you one thing, it would be the ability to see yourself
-        through the eyes of the people who cherish you.
-      </p>
-      <p>You would understand just how wonderful you are. 🫂</p>
-    </div>
-  </div>
-  <button onclick="showPage('memories')">Let's Visit Our Memories 📸</button>
+<h1>A Little Gift for You 🌷</h1>
+<div class="card">
+<div class="big">🎁</div>
+<p>There are people who make life brighter without even trying.</p>
+<p>And then there is you, Nikhila.</p>
+<button onclick="revealSpecial()">Unlock Your Secret Message 💗</button>
+<div id="specialMessage" class="hidden">
+<h2>You Are One of a Kind! ❤️</h2>
+<p>
+If I could gift you one thing, it would be the ability to see yourself
+through the eyes of the people who cherish you.
+</p>
+<p>You would understand just how wonderful you are. 🫂</p>
+<h2>Never underestimate your beautiful smile! 🌷</h2>
+</div>
+</div>
+<button onclick="showPage('memories')">Visit Our Memories 📸</button>
 </section>
 
-<!-- MEMORIES -->
+<!-- PHOTOS -->
 <section id="memories" class="page">
-  <h1>Little Moments, Beautiful Memories 📸</h1>
-  <p>Some moments deserve to stay forever.</p>
-  <div class="gallery">
-    <img src="photo1.jpg" alt="Memory 1">
-    <img src="photo2.jpg" alt="Memory 2">
-    <img src="photo3.jpg" alt="Memory 3">
-    <img src="photo4.jpg" alt="Memory 4">
-    <img src="photo5.jpg" alt="Memory 5">
-    <img src="photo6.jpg" alt="Memory 6">
-  </div>
-  <div class="card">
-    <h2>One More Special Memory 💞</h2>
-    <p>Some photographs are more than pictures. They hold a thousand feelings.</p>
-    <button onclick="showPage('together')">Reveal Our Special Memory ❤️</button>
-  </div>
-  <button onclick="showPage('cake')">One Last Birthday Surprise 🎂</button>
+<h1>Little Moments, Beautiful Memories 📸</h1>
+<p>Some moments deserve to stay forever.</p>
+<div class="gallery">
+<img src="photo1.jpg" alt="Memory 1">
+<img src="photo2.jpg" alt="Memory 2">
+<img src="photo3.jpg" alt="Memory 3">
+<img src="photo4.jpg" alt="Memory 4">
+<img src="photo5.jpg" alt="Memory 5">
+<img src="photo6.jpg" alt="Memory 6">
+</div>
+<div class="card">
+<h2>One More Special Memory 💞</h2>
+<p>Some photographs are more than pictures. They hold a thousand feelings.</p>
+<button onclick="showPage('together')">Reveal Our Special Memory ❤️</button>
+</div>
+<button onclick="showPage('cake')">The Birthday Cake Awaits 🎂</button>
 </section>
 
-<!-- RESERVED PHOTO7 PAGE -->
+<!-- PHOTO 7 -->
 <section id="together" class="page">
-  <h1>Our Special Memory ❤️</h1>
-  <div class="card">
-    <div class="memory-placeholder">
-      <div class="big">📷</div>
-      <h2>A Moment Just for Us</h2>
-      <p>
-        This special space is reserved for one photograph that means a little
-        more than all the others.
-      </p>
-      <p class="small">
-        Our together photo will be revealed here when photo7.jpg is added.
-      </p>
-    </div>
-    <p>
-      One photograph, two smiles, and a memory worth keeping forever. 💗
-    </p>
-  </div>
-  <button onclick="showPage('memories')">Back to Memories</button>
-  <button onclick="showPage('cake')">Continue to the Cake 🎂</button>
+<h1>Our Special Memory ❤️</h1>
+<div class="card">
+<div class="memory-placeholder">
+<div class="big">📷</div>
+<h2>A Moment Just for Us</h2>
+<img src="photo7.jpg" alt="Our special photograph"
+onerror="this.style.display='none'">
+<p>
+One photograph, two smiles, and a memory worth keeping forever. 💗
+</p>
+</div>
+</div>
+<button onclick="showPage('memories')">Back to Memories</button>
+<button onclick="showPage('cake')">Continue to the Cake 🎂</button>
 </section>
 
 <!-- CAKE -->
 <section id="cake" class="page">
-  <h1>Make a Birthday Wish! 🎂</h1>
-  <div class="card">
-    <div class="cake">🎂</div>
-    <span id="flame">🕯️ 🕯️ 🕯️</span>
-    <h2>Happy Birthday, Nikhila! 💗</h2>
-    <p>Close your eyes, make a wish and blow out your candles!</p>
-    <button onclick="blowCandles()">Blow the Candles 🌬️</button>
-    <div id="cakeMessage" class="result"></div>
-  </div>
-  <button onclick="showPage('final')">Open Your Final Surprise ✨</button>
+<h1>Make a Birthday Wish! 🎂</h1>
+<div class="card">
+<div class="cake">🎂</div>
+<span id="flame">🕯️ 🕯️ 🕯️</span>
+<h2>Happy Birthday, Nikhila! 💗</h2>
+<p>Close your eyes, make a wish and blow out your candles!</p>
+<button onclick="blowCandles()">Blow the Candles 🌬️</button>
+<div id="cakeMessage" class="result"></div>
+</div>
+<button onclick="showPage('final')">Your Final Surprise ✨</button>
 </section>
 
 <!-- FINAL -->
 <section id="final" class="page">
-  <div style="padding-top:6vh">
-    <div style="font-size:75px">💗🌷✨</div>
-    <h1>Happy Birthday, Nikhila!</h1>
-    <div class="card">
-      <h2>Some people are gifts themselves.</h2>
-      <p>
-        Thank you for being part of my beautiful memories.
-        I hope this new chapter brings you countless reasons to smile,
-        dreams that come true, and happiness in every little moment.
-      </p>
-      <p>
-        Wherever life takes us, may we always have beautiful memories
-        to look back on.
-      </p>
-      <h2>Keep smiling. Keep shining. Always. ❤️</h2>
-      <p class="heart">♡</p>
-      <h3>With lots of affection,</h3>
-      <h2>Ramesh 💌</h2>
-    </div>
-    <p>Made with a little creativity and a lot of affection.</p>
-    <button onclick="showPage('memories')">Relive Our Memories 📸</button>
-  </div>
+<div style="padding-top:5vh">
+<div class="big">💗🌷✨</div>
+<h1>Happy Birthday, Nikhila!</h1>
+<div class="card">
+<h2>Some People Are Gifts Themselves.</h2>
+<p>
+Thank you for being part of my beautiful memories.
+I hope this new chapter brings you countless reasons to smile,
+dreams that come true, and happiness in every little moment.
+</p>
+<p>
+Wherever life takes us, may we always have beautiful memories
+to look back on.
+</p>
+<h2>Keep Smiling. Keep Shining. Always. ❤️</h2>
+<div class="heart">♡</div>
+<h3>With lots of affection,</h3>
+<h2>Ramesh 💌</h2>
+</div>
+<p>Made with a little creativity and a lot of affection.</p>
+<button onclick="showPage('memories')">Relive Our Memories 📸</button>
+<button onclick="showPage('intro')">Experience the Surprise Again 💗</button>
+</div>
 </section>
 
-<footer>
-  A little birthday world made with care 💗
-</footer>
+<footer>A little birthday world made with care 💗</footer>
 
-<!-- MUSIC -->
 <audio id="birthdayMusic" loop>
-  <source src="kannada-song.mp3" type="audio/mpeg">
+<source src="kannada-song.mp3" type="audio/mpeg">
 </audio>
 
 <script>
 function showPage(id){
-  document.querySelectorAll('.page').forEach(page=>{
-    page.classList.remove('active');
-  });
-  document.getElementById(id).classList.add('active');
-  window.scrollTo({top:0,behavior:'smooth'});
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo({top:0,behavior:'smooth'});
 }
 
 function unlock(){
-  const entered=document.getElementById('password').value;
-  if(entered==="Nikhila iloveyou"){
-    showPage('intro');
-    const music=document.getElementById('birthdayMusic');
-    music.play().catch(()=>{});
-  }else{
-    document.getElementById('lockMessage').textContent=
-      "Oops! That's not the secret password. Try again 💗";
-  }
+const entered=document.getElementById('password').value;
+if(entered==="Nikhila iloveyou"){
+showPage('intro');
+document.getElementById('birthdayMusic').play().catch(()=>{});
+}else{
+document.getElementById('lockMessage').textContent=
+"Oops! That's not the secret password. Try again 💗";
+}
 }
 
-document.getElementById('password').addEventListener('keydown',function(e){
-  if(e.key==="Enter") unlock();
+document.getElementById('password').addEventListener('keydown',e=>{
+if(e.key==="Enter")unlock();
 });
 
 function openLetter(){
-  document.getElementById('letterText').style.display='block';
-  document.getElementById('letterHint').textContent=
-    "A little message, written just for you. ❤️";
+document.getElementById('letterText').style.display='block';
+document.getElementById('letterHint').textContent=
+"A little message, written just for you. ❤️";
 }
 
-function heartChoice(number){
-  const messages=[
-    "You deserve all the happiness in the world! 💗",
-    "Never forget how special you are. 🌷",
-    "May your smile always find a reason to shine! ✨"
-  ];
-  document.getElementById('heartResult').textContent=messages[number-1];
+const heartMessages=[
+"You deserve all the happiness in the world! 💗",
+"Never forget how special you are. 🌷",
+"May your smile always find a reason to shine! ✨"
+];
+
+function heartChoice(n){
+document.getElementById('heartResult').textContent=heartMessages[n];
 }
 
-function answer(question,result){
-  const output=document.getElementById('q'+question);
-  if(result==='right'){
-    output.textContent="Correct! You're amazing! 💖";
-  }else{
-    output.textContent="A little try again moment! 😊";
-  }
+function findTreasure(n){
+const messages=[
+"Surprise! Your smile makes ordinary days beautiful! 🌷",
+"Hidden treasure discovered: A lifetime of happy memories! 💗",
+"Your secret gift is a thousand reasons to smile! ✨",
+"You're a rare and wonderful person, Nikhila! ❤️"
+];
+document.getElementById('treasureResult').textContent=messages[n];
+}
+
+let correct=0;
+let answered={};
+
+function answer(q,right){
+if(answered[q])return;
+answered[q]=true;
+const output=document.getElementById('q'+q);
+if(right){
+correct++;
+output.textContent="Correct! You're amazing! 💖";
+}else{
+output.textContent="A little try again moment! 😊";
+}
+if(Object.keys(answered).length===3){
+document.getElementById('score').textContent=
+"You got "+correct+" out of 3! Birthday superstar! 🏆";
+}
+}
+
+const symbols=['🌷','🌷','💗','💗','🎀','🎀'];
+let first=null;
+let locked=false;
+let matched=0;
+
+function resetMatch(){
+first=null;
+locked=false;
+matched=0;
+const grid=document.getElementById('matchGrid');
+grid.innerHTML='';
+document.getElementById('matchResult').textContent='';
+document.getElementById('progressBar').style.width='0%';
+
+const shuffled=[...symbols].sort(()=>Math.random()-.5);
+
+shuffled.forEach((symbol,index)=>{
+const btn=document.createElement('button');
+btn.textContent='❔';
+btn.dataset.symbol=symbol;
+btn.onclick=()=>flipCard(btn);
+grid.appendChild(btn);
+});
+}
+
+function flipCard(btn){
+if(locked||btn.textContent!=='❔')return;
+btn.textContent=btn.dataset.symbol;
+
+if(!first){
+first=btn;
+return;
+}
+if(first===btn)return;
+
+if(first.dataset.symbol===btn.dataset.symbol){
+matched++;
+first=null;
+document.getElementById('progressBar').style.width=
+(matched/3*100)+'%';
+if(matched===3){
+document.getElementById('matchResult').textContent=
+"You found all the pairs! You're a memory champion! 🏆💗";
+}
+}else{
+locked=true;
+const previous=first;
+first=null;
+setTimeout(()=>{
+previous.textContent='❔';
+btn.textContent='❔';
+locked=false;
+},750);
+}
 }
 
 function revealSpecial(){
-  document.getElementById('specialMessage').style.display='block';
+document.getElementById('specialMessage').style.display='block';
 }
 
 function blowCandles(){
-  document.getElementById('flame').textContent="💨 💨 💨";
-  document.getElementById('cakeMessage').textContent=
-    "Wish made! May all your beautiful dreams come true! 🎉❤️";
-  launchConfetti();
+document.getElementById('flame').textContent="💨 💨 💨";
+document.getElementById('cakeMessage').textContent=
+"Wish made! May all your beautiful dreams come true! 🎉❤️";
+launchConfetti();
 }
 
 function launchConfetti(){
-  for(let i=0;i<35;i++){
-    const item=document.createElement('div');
-    item.textContent=['💗','✨','🎉','🌸'][Math.floor(Math.random()*4)];
-    item.className='floating';
-    item.style.left=Math.random()*100+'%';
-    item.style.animationDuration=(4+Math.random()*5)+'s';
-    item.style.fontSize=(16+Math.random()*20)+'px';
-    document.body.appendChild(item);
-    setTimeout(()=>item.remove(),9000);
-  }
+for(let i=0;i<65;i++){
+const item=document.createElement('div');
+item.textContent=['💗','✨','🎉','🌸','💕'][Math.floor(Math.random()*5)];
+item.className='floating';
+item.style.left=Math.random()*100+'%';
+item.style.animationDuration=(4+Math.random()*5)+'s';
+item.style.fontSize=(16+Math.random()*20)+'px';
+document.body.appendChild(item);
+setTimeout(()=>item.remove(),9500);
+}
 }
 
 function createHearts(){
-  const container=document.getElementById('floatingHearts');
-  setInterval(()=>{
-    const heart=document.createElement('div');
-    heart.textContent=['♡','💗','💕','✨'][Math.floor(Math.random()*4)];
-    heart.className='floating';
-    heart.style.left=Math.random()*100+'%';
-    heart.style.animationDuration=(7+Math.random()*6)+'s';
-    heart.style.fontSize=(15+Math.random()*15)+'px';
-    container.appendChild(heart);
-    setTimeout(()=>heart.remove(),13000);
-  },1100);
+setInterval(()=>{
+const heart=document.createElement('div');
+heart.textContent=['♡','💗','💕','✨','🌸'][Math.floor(Math.random()*5)];
+heart.className='floating';
+heart.style.left=Math.random()*100+'%';
+heart.style.animationDuration=(7+Math.random()*6)+'s';
+heart.style.fontSize=(15+Math.random()*15)+'px';
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),13000);
+},1100);
 }
+
+resetMatch();
 createHearts();
 </script>
 </body>
